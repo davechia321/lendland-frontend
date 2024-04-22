@@ -2,7 +2,7 @@ import BigNumber from 'bignumber.js';
 
 import { ONE_TRILLION } from 'constants/numbers';
 import PLACEHOLDER_KEY from 'constants/placeholderKey';
-import type { Token, VToken } from 'types';
+import type { Token, LeToken } from 'types';
 
 import shortenValueWithSuffix from '../shortenValueWithSuffix';
 
@@ -12,7 +12,7 @@ const MIN_DECIMALS = 2;
 
 export interface FormatTokensToReadableValueInput {
   value: BigNumber | undefined;
-  token: Token | VToken | undefined;
+  token: Token | LeToken | undefined;
   addSymbol?: boolean;
   roundingMode?: BigNumber.RoundingMode;
 }

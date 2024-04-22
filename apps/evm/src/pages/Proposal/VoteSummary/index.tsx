@@ -40,7 +40,7 @@ const VoteSummary = ({
   const styles = useStyles();
   const { t } = useTranslation();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const getVoteWeight = useCallback(

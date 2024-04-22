@@ -1,7 +1,7 @@
 import { BSC_MAINNET_CAN_ADDRESS } from 'constants/address';
 import type { LegacyPoolComptroller, PoolLens, VenusLens } from 'libs/contracts';
 import { logError } from 'libs/errors';
-import type { Token, VToken } from 'types';
+import type { Token, LeToken } from 'types';
 import { areAddressesEqual } from 'utilities';
 import findTokenByAddress from 'utilities/findTokenByAddress';
 
@@ -15,7 +15,7 @@ export interface GetVTokensInput {
 }
 
 export type GetVTokensOutput = {
-  leTokens: VToken[];
+  leTokens: LeToken[];
 };
 
 const getVTokens = async ({
@@ -31,7 +31,7 @@ const getVTokens = async ({
     legacyPoolComptrollerContract ? legacyPoolComptrollerContract.getAllMarkets() : undefined,
   ]);
 
-  const vTokenMetaData = isolatedPools.reduce<
+  const leTokenMetaData = isolatedPools.reduce<
     {
       leToken: string;
       underlyingAssetAddress: string;
@@ -43,11 +43,11 @@ const getVTokens = async ({
     const legacyPoolVTokenMetaData =
       await venusLensContract.callStatic.vTokenMetadataAll(legacyPoolVTokenAddresses);
 
-    vTokenMetaData.push(...legacyPoolVTokenMetaData);
+    leTokenMetaData.push(...legacyPoolVTokenMetaData);
   }
 
   // Shape meta data into leToken
-  const leTokens = vTokenMetaData.reduce<VToken[]>((acc, metaData) => {
+  const leTokens = leTokenMetaData.reduce<LeToken[]>((acc, metaData) => {
     // Temporary workaround to filter out CAN
     if (areAddressesEqual(metaData.underlyingAssetAddress, BSC_MAINNET_CAN_ADDRESS)) {
       // TODO: remove once a more generic solution has been integrated on the contract side
@@ -64,7 +64,7 @@ const getVTokens = async ({
       return acc;
     }
 
-    const leToken: VToken = {
+    const leToken: LeToken = {
       address: metaData.leToken,
       decimals: 8,
       symbol: `v${underlyingToken.symbol}`,

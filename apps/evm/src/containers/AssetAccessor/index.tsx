@@ -4,13 +4,13 @@ import { Spinner } from 'components';
 import { ConnectWallet } from 'containers/ConnectWallet';
 import useIsTokenActionEnabled from 'hooks/useIsTokenActionEnabled';
 import { useAccountAddress } from 'libs/wallet';
-import type { Asset, Pool, TokenAction, VToken } from 'types';
+import type { Asset, Pool, TokenAction, LeToken } from 'types';
 import { areTokensEqual } from 'utilities';
 
 import DisabledActionNotice from './DisabledActionNotice';
 
 export interface AssetAccessorProps {
-  leToken: VToken;
+  leToken: LeToken;
   poolComptrollerAddress: string;
   connectWalletMessage: string;
   action: TokenAction;

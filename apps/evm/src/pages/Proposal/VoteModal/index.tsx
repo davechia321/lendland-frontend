@@ -29,7 +29,7 @@ const VoteModal: React.FC<VoteModalProps> = ({
   const { t } = useTranslation();
   const styles = useStyles();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   let title: string;

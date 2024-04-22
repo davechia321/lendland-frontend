@@ -57,14 +57,14 @@ const XvsTableUi: React.FC<XvsTableProps> = ({ assets, isFetchingAssets, lela })
         renderCell: ({ xvsPerDay }) => (
           <Typography variant="small1" css={[styles.whiteText, styles.fontWeight400]}>
             {formatTokensToReadableValue({
-              // value: xvsPerDay,
-              value: BigNumber(0),
+              value: xvsPerDay,
+              // value: BigNumber(0),
               token: lela,
             })}
           </Typography>
         ),
-        // sortRows: (rowA, rowB, direction) =>
-        //   compareBigNumbers(rowA.xvsPerDay, rowB.xvsPerDay, direction),
+        sortRows: (rowA, rowB, direction) =>
+          compareBigNumbers(rowA.xvsPerDay, rowB.xvsPerDay, direction),
       },
       {
         key: 'supplyXvsApy',
@@ -73,12 +73,12 @@ const XvsTableUi: React.FC<XvsTableProps> = ({ assets, isFetchingAssets, lela })
         align: 'right',
         renderCell: ({ xvsSupplyApy }) => (
           <Typography variant="small1" css={[styles.whiteText, styles.fontWeight400]}>
-            {/* {formatPercentageToReadableValue(xvsSupplyApy)} */}
-            {'0%'}
+            {formatPercentageToReadableValue(xvsSupplyApy)}
+            {/* {'0%'} */}
           </Typography>
         ),
-        // sortRows: (rowA, rowB, direction) =>
-        //   compareBigNumbers(rowA.xvsSupplyApy, rowB.xvsSupplyApy, direction),
+        sortRows: (rowA, rowB, direction) =>
+          compareBigNumbers(rowA.xvsSupplyApy, rowB.xvsSupplyApy, direction),
       },
       {
         key: 'borrowXvsApy',
@@ -87,12 +87,12 @@ const XvsTableUi: React.FC<XvsTableProps> = ({ assets, isFetchingAssets, lela })
         align: 'right',
         renderCell: ({ xvsBorrowApy }) => (
           <Typography variant="small1" css={[styles.whiteText, styles.fontWeight400]}>
-            {/* {formatPercentageToReadableValue(xvsBorrowApy)} */}
-            {'0%'}
+            {formatPercentageToReadableValue(xvsBorrowApy)}
+            {/* {'0%'} */}
           </Typography>
         ),
-        // sortRows: (rowA, rowB, direction) =>
-        //   compareBigNumbers(rowA.xvsBorrowApy, rowB.xvsBorrowApy, direction),
+        sortRows: (rowA, rowB, direction) =>
+          compareBigNumbers(rowA.xvsBorrowApy, rowB.xvsBorrowApy, direction),
       },
     ],
     [t, lela, styles.fontWeight400, styles.whiteText],
@@ -123,7 +123,7 @@ const XvsTable: React.FC = () => {
   });
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const lela = useGetToken({
@@ -150,8 +150,8 @@ const XvsTable: React.FC = () => {
 
   // const assetsWithVai = useMemo(() => {
   //   const allAssets: TableAsset[] = (getLegacyPoolData?.pool.assets || []).map(asset => {
-  //     // Note: assets from the core pool only yield XVS, hence why we only take
-  //     // the first distribution token in consideration (which will always be XVS
+  //     // Note: assets from the core pool only yield LELA, hence why we only take
+  //     // the first distribution token in consideration (which will always be LELA
   //     // here)
   //     const supplyXvsDistribution = asset.supplyDistributions[0] as RewardDistributorDistribution;
   //     const borrowXvsDistribution = asset.borrowDistributions[0] as RewardDistributorDistribution;

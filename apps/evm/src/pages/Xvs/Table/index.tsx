@@ -117,7 +117,7 @@ const XvsTable: React.FC = () => {
   });
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { data: getLegacyPoolData, isLoading: isGetLegacyPoolLoading } = useGetLegacyPool({
@@ -140,8 +140,8 @@ const XvsTable: React.FC = () => {
 
   const assetsWithVai = useMemo(() => {
     const allAssets: TableAsset[] = (getLegacyPoolData?.pool.assets || []).map(asset => {
-      // Note: assets from the core pool only yield XVS, hence why we only take
-      // the first distribution token in consideration (which will always be XVS
+      // Note: assets from the core pool only yield LELA, hence why we only take
+      // the first distribution token in consideration (which will always be LELA
       // here)
       const supplyXvsDistribution = asset.supplyDistributions[0] as RewardDistributorDistribution;
       const borrowXvsDistribution = asset.borrowDistributions[0] as RewardDistributorDistribution;

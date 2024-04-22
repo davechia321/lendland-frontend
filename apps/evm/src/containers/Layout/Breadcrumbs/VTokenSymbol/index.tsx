@@ -4,11 +4,11 @@ import { useGetVTokens } from 'clients/api';
 import { Icon, TertiaryButton } from 'components';
 import PLACEHOLDER_KEY from 'constants/placeholderKey';
 import { addTokenToWallet, canAddTokenToWallet, useAccountAddress } from 'libs/wallet';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 import { findTokenByAddress } from 'utilities';
 
 export interface VTokenSymbolUiProps {
-  leToken?: VToken;
+  leToken?: LeToken;
   isUserConnected: boolean;
 }
 

@@ -212,7 +212,7 @@ export interface VenusLensInterface extends utils.Interface {
     "getXVSBalanceMetadataExt(address,address,address)": FunctionFragment;
     "pendingRewards(address,address)": FunctionFragment;
     "vTokenBalances(address,address)": FunctionFragment;
-    "vTokenBalancesAll(address[],address)": FunctionFragment;
+    "leTokenBalancesAll(address[],address)": FunctionFragment;
     "vTokenMetadata(address)": FunctionFragment;
     "vTokenMetadataAll(address[])": FunctionFragment;
     "vTokenUnderlyingPrice(address)": FunctionFragment;
@@ -229,7 +229,7 @@ export interface VenusLensInterface extends utils.Interface {
       | "getXVSBalanceMetadataExt"
       | "pendingRewards"
       | "vTokenBalances"
-      | "vTokenBalancesAll"
+      | "leTokenBalancesAll"
       | "vTokenMetadata"
       | "vTokenMetadataAll"
       | "vTokenUnderlyingPrice"
@@ -269,7 +269,7 @@ export interface VenusLensInterface extends utils.Interface {
     values: [string, string]
   ): string;
   encodeFunctionData(
-    functionFragment: "vTokenBalancesAll",
+    functionFragment: "leTokenBalancesAll",
     values: [string[], string]
   ): string;
   encodeFunctionData(
@@ -322,7 +322,7 @@ export interface VenusLensInterface extends utils.Interface {
     data: BytesLike
   ): Result;
   decodeFunctionResult(
-    functionFragment: "vTokenBalancesAll",
+    functionFragment: "leTokenBalancesAll",
     data: BytesLike
   ): Result;
   decodeFunctionResult(
@@ -418,7 +418,7 @@ export interface VenusLens extends BaseContract {
       overrides?: Overrides & { from?: string }
     ): Promise<ContractTransaction>;
 
-    vTokenBalancesAll(
+    leTokenBalancesAll(
       leTokens: string[],
       account: string,
       overrides?: Overrides & { from?: string }
@@ -491,7 +491,7 @@ export interface VenusLens extends BaseContract {
     overrides?: Overrides & { from?: string }
   ): Promise<ContractTransaction>;
 
-  vTokenBalancesAll(
+  leTokenBalancesAll(
     leTokens: string[],
     account: string,
     overrides?: Overrides & { from?: string }
@@ -564,7 +564,7 @@ export interface VenusLens extends BaseContract {
       overrides?: CallOverrides
     ): Promise<VenusLens.VTokenBalancesStructOutput>;
 
-    vTokenBalancesAll(
+    leTokenBalancesAll(
       leTokens: string[],
       account: string,
       overrides?: CallOverrides
@@ -640,7 +640,7 @@ export interface VenusLens extends BaseContract {
       overrides?: Overrides & { from?: string }
     ): Promise<BigNumber>;
 
-    vTokenBalancesAll(
+    leTokenBalancesAll(
       leTokens: string[],
       account: string,
       overrides?: Overrides & { from?: string }
@@ -714,7 +714,7 @@ export interface VenusLens extends BaseContract {
       overrides?: Overrides & { from?: string }
     ): Promise<PopulatedTransaction>;
 
-    vTokenBalancesAll(
+    leTokenBalancesAll(
       leTokens: string[],
       account: string,
       overrides?: Overrides & { from?: string }

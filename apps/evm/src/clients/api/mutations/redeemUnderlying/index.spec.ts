@@ -2,7 +2,7 @@ import BigNumber from 'bignumber.js';
 
 import fakeContractTransaction from '__mocks__/models/contractTransaction';
 
-import type { VBep20 } from 'libs/contracts';
+import type { LeToken20 } from 'libs/contracts';
 
 import redeemUnderlying from '.';
 
@@ -14,7 +14,7 @@ describe('redeemUnderlying', () => {
 
     const fakeContract = {
       redeemUnderlying: redeemUnderlyingMock,
-    } as unknown as VBep20;
+    } as unknown as LeToken20;
 
     const response = await redeemUnderlying({
       vTokenContract: fakeContract,

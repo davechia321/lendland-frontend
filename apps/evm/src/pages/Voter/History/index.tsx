@@ -30,7 +30,7 @@ export const History: React.FC<HistoryProps> = ({
   const { t } = useTranslation();
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   return (

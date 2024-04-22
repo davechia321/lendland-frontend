@@ -4,14 +4,14 @@ import FunctionKey from 'constants/functionKey';
 import { type UseSendTransactionOptions, useSendTransaction } from 'hooks/useSendTransaction';
 import { useGetNativeTokenGatewayContract } from 'libs/contracts';
 import { useChainId } from 'libs/wallet';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 import { callOrThrow } from 'utilities';
 
 type TrimmedRedeemAndUnwrapInput = Omit<RedeemAndUnwrapInput, 'nativeTokenGatewayContract'>;
 type Options = UseSendTransactionOptions<TrimmedRedeemAndUnwrapInput>;
 
 const useRedeemAndUnwrap = (
-  { leToken, poolComptrollerAddress }: { leToken: VToken; poolComptrollerAddress: string },
+  { leToken, poolComptrollerAddress }: { leToken: LeToken; poolComptrollerAddress: string },
   options?: Options,
 ) => {
   const { chainId } = useChainId();

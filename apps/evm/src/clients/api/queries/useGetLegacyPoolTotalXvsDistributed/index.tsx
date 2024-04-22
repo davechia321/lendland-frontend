@@ -19,7 +19,7 @@ const useGetLegacyPoolTotalXvsDistributed = (): UseGetLegacyPoolTotalXvsDistribu
     useGetLegacyPoolMarkets();
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const totalXvsDistributedMantissa = useMemo(() => {

@@ -259,7 +259,7 @@ const GovernanceProposal: React.FC<
   const { accountAddress } = useAccountAddress();
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { data: userVoteReceipt } = useGetVoteReceipt(

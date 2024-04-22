@@ -11,8 +11,8 @@ export const bobaSepolia =  defineChain({
     symbol: 'ETH',
   },
   rpcUrls: {
-    default: { http: ['https://sepolia.boba.network'] },
-    public: { http: ['https://sepolia.boba.network'] },
+    default: { http: ['https://boba-sepolia.gateway.tenderly.co'] },
+    public: { http: ['https://boba-sepolia.gateway.tenderly.co'] },
   },
   blockExplorers: {
     etherscan: { name: 'BOBAScan', url: 'https://testnet.bobascan.com' },

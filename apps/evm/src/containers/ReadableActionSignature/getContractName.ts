@@ -1,11 +1,11 @@
 import addresses from 'libs/contracts/generated/infos/addresses';
-import type { ChainId, Token, VToken } from 'types';
+import type { ChainId, Token, LeToken } from 'types';
 import areAddressesEqual from 'utilities/areAddressesEqual';
 import findTokenByAddress from 'utilities/findTokenByAddress';
 
 export interface GetContractNameInput {
   target: string;
-  leTokens: VToken[];
+  leTokens: LeToken[];
   tokens: Token[];
   chainId: ChainId;
 }

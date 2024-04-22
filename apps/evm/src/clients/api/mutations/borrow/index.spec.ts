@@ -2,7 +2,7 @@ import BigNumber from 'bignumber.js';
 
 import fakeContractTransaction from '__mocks__/models/contractTransaction';
 
-import type { VBep20 } from 'libs/contracts';
+import type { LeToken20 } from 'libs/contracts';
 
 import borrow from '.';
 
@@ -13,7 +13,7 @@ describe('borrow', () => {
 
     const fakeContract = {
       borrow: borrowMock,
-    } as unknown as VBep20;
+    } as unknown as LeToken20;
 
     const response = await borrow({
       vTokenContract: fakeContract,

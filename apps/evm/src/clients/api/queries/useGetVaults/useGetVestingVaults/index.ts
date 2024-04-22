@@ -33,7 +33,7 @@ const useGetVestingVaults = ({
   const { blocksPerDay } = useGetChainMetadata();
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
   const tokens = useGetTokens();
 
@@ -42,11 +42,11 @@ const useGetVestingVaults = ({
     isLoading: isGetXvsVaultPoolCountLoading,
   } = useGetXvsVaultPoolCount();
 
-  // Fetch data generic to all XVS pools
+  // Fetch data generic to all LELA pools
   const { data: xvsVaultRewardMantissaPerBlock, isLoading: isGetXvsVaultRewardPerBlockLoading } =
     useGetXvsVaultRewardPerBlock(
       {
-        tokenAddress: lela!.address, // We ensure XVS exists through the enabled option
+        tokenAddress: lela!.address, // We ensure LELA exists through the enabled option
       },
       {
         enabled: !!lela,
@@ -58,7 +58,7 @@ const useGetVestingVaults = ({
     isLoading: isGetXvsVaultTotalAllocationPointsLoading,
   } = useGetXvsVaultTotalAllocationPoints(
     {
-      tokenAddress: lela!.address, // We ensure XVS exists through the enabled option
+      tokenAddress: lela!.address, // We ensure LELA exists through the enabled option
     },
     {
       enabled: !!lela,

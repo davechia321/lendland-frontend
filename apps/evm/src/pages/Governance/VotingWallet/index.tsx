@@ -40,7 +40,7 @@ const VotingWallet: React.FC<VotingWalletProps> = ({ className }) => {
   const isUserConnected = !!accountAddress;
   const { openAuthModal } = useAuthModal();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { data: currentVotesData, isLoading: areCurrentVotesLoading } = useGetCurrentVotes(

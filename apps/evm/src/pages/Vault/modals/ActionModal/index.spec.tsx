@@ -23,7 +23,7 @@ const baseProps: ActionModalProps = {
   onSubmit: noop,
   isSubmitting: false,
   availableTokensMantissa: new BigNumber('100000000000000000000000'),
-  availableTokensLabel: 'Available XVS',
+  availableTokensLabel: 'Available LELA',
   tokenNeedsToBeApproved: true,
   spenderAddress: fakeXvsVaultAddress,
 };

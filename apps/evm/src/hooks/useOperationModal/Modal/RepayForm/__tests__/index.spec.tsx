@@ -33,7 +33,7 @@ describe('RepayForm', () => {
       },
     );
 
-    // await waitFor(() => getByText('1.00K XVS'));
+    // await waitFor(() => getByText('1.00K LELA'));
     await waitFor(() => getByText('0 LELA'));
   });
 

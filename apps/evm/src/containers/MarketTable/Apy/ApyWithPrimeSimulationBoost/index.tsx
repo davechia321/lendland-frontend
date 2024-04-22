@@ -74,14 +74,14 @@ export const ApyWithPrimeSimulationBoost: React.FC<ApyWithPrimeSimulationBoostPr
   return (
     <div>
       <p className="text-sm">
-        {/* {readableApy}{' '} */}
-        {'0%'}{' '}
-        {/* <span className="text-grey text-sm">{type === 'supply' && <>/ {readableLtv}</>}</span> */}
-        <span className="text-grey text-sm">{type === 'supply' && <>/ {'0%'}</>}</span>
+        {readableApy}{' '}
+        {/* {'0%'}{' '} */}
+        <span className="text-grey text-sm">{type === 'supply' && <>/ {readableLtv}</>}</span>
+        {/* <span className="text-grey text-sm">{type === 'supply' && <>/ {'0%'}</>}</span> */}
       </p>
 
       <div className="whitespace-nowrap">
-        {/* <Tooltip
+        <Tooltip
           className="inline-block align-middle"
           title={
             isPrimeCalculatorEnabled ? (
@@ -103,7 +103,7 @@ export const ApyWithPrimeSimulationBoost: React.FC<ApyWithPrimeSimulationBoostPr
             )
           }
         >
-        </Tooltip> */}
+        </Tooltip>
         <SenaryButton
           className="hover:border-lightGrey h-6 cursor-help rounded-full p-1"
           onClick={e => e.stopPropagation()}
@@ -114,8 +114,8 @@ export const ApyWithPrimeSimulationBoost: React.FC<ApyWithPrimeSimulationBoostPr
             alt={t('marketTable.apy.primeSimulationBoost.primeLogoAlt')}
           />
 
-          {/* <span className="text-yellowDarker">{readableApyWithPrime}</span> */}
-          <span className="text-yellowDarker">{'0%'}</span>
+          <span className="text-yellowDarker">{readableApyWithPrime}</span>
+          {/* <span className="text-yellowDarker">{'0%'}</span> */}
         </SenaryButton>
       </div>
     </div>

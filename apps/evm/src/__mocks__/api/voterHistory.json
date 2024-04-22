@@ -95,7 +95,7 @@
     },
     {
       "proposalId": 287,
-      "description": "{\"version\":\"v2\",\"title\":\"Fix XVS address in Comptroller\",\"description\":\".\",\"forDescription\":\"y\",\"againstDescription\":\"n\",\"abstainDescription\":\"idk\"}",
+      "description": "{\"version\":\"v2\",\"title\":\"Fix LELA address in Comptroller\",\"description\":\".\",\"forDescription\":\"y\",\"againstDescription\":\"n\",\"abstainDescription\":\"idk\"}",
       "createdBlock": 33279156,
       "createdTxHash": "0x3c0a3d59b6ca7c3413abd28fb1a388140a0838a9ef18c7af086815d00f38a764",
       "createdTimestamp": 1694534336,

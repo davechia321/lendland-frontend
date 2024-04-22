@@ -86,7 +86,7 @@ describe('PrimeStatusBanner', () => {
     expect(queryByTestId(TEST_IDS.primeTokensLeftWarning)).toBeVisible();
   });
 
-  it('displays the time remaining to be a Prime user, when a user has staked enough XVS', async () => {
+  it('displays the time remaining to be a Prime user, when a user has staked enough LELA', async () => {
     const text = '10 minutes until you can claim Prime rewards';
     (useGetXvsVaultUserInfo as Vi.Mock).mockImplementation(() => ({
       data: {

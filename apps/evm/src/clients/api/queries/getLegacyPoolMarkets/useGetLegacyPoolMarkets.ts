@@ -17,7 +17,7 @@ type Options = QueryObserverOptions<
 
 const useGetLegacyPoolMarkets = (options?: Options) => {
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   return useQuery(

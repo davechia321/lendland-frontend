@@ -17,7 +17,7 @@ describe('useGetToken', () => {
   it('returns token when a corresponding symbol is found', () => {
     const { result } = renderHook(() =>
       useGetToken({
-        symbol: 'XVS',
+        symbol: 'LELA',
       }),
     );
 

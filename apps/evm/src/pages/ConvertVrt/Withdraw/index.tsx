@@ -26,7 +26,7 @@ const Withdraw: React.FC<WithdrawProps> = ({
   const { t } = useTranslation();
   const styles = useStyles();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { userHasLunaOrUstCollateralEnabled, openLunaUstWarningModal } = useLunaUstWarning();

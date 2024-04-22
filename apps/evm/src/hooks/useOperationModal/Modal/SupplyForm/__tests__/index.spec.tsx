@@ -31,7 +31,7 @@ describe('SupplyForm', () => {
       },
     );
 
-    await waitFor(() => getByText('8.90K XVS'));
+    await waitFor(() => getByText('8.90K LELA'));
   });
 
   it('displays warning notice if asset is from an isolated pool', async () => {
@@ -49,7 +49,7 @@ describe('SupplyForm', () => {
 
     await waitFor(() => getByTestId(TEST_IDS.noticeAssetWarning));
     expect(getByTestId(TEST_IDS.noticeAssetWarning).textContent).toMatchInlineSnapshot(
-      '"Supplying XVS to the Venus pool will enable you to borrow tokens from this pool exclusively.Show tokens from the Venus pool"',
+      '"Supplying LELA to the Venus pool will enable you to borrow tokens from this pool exclusively.Show tokens from the Venus pool"',
     );
   });
 
@@ -131,7 +131,7 @@ describe('SupplyForm', () => {
     // Check warning is displayed
     await waitFor(() => getByTestId(TEST_IDS.noticeError));
     expect(getByTestId(TEST_IDS.noticeError).textContent).toMatchInlineSnapshot(
-      '"The supply cap of 100.00 XVS has been reached for this pool. You can not supply to this market anymore until withdraws are made or its supply cap is increased."',
+      '"The supply cap of 100.00 LELA has been reached for this pool. You can not supply to this market anymore until withdraws are made or its supply cap is increased."',
     );
 
     // Check submit button is disabled
@@ -180,7 +180,7 @@ describe('SupplyForm', () => {
     // Check error notice is displayed
     await waitFor(() => expect(getByTestId(TEST_IDS.noticeError)));
     expect(getByTestId(TEST_IDS.noticeError).textContent).toMatchInlineSnapshot(
-      '"You can not supply more than 90.00 XVS to this pool, as the supply cap for this market is set at 100.00 XVS and 10.00 XVS are currently being supplied to it."',
+      '"You can not supply more than 90.00 LELA to this pool, as the supply cap for this market is set at 100.00 LELA and 10.00 LELA are currently being supplied to it."',
     );
 
     // Check submit button is still disabled

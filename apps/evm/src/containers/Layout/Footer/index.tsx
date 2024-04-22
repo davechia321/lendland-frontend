@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
   const { t } = useTranslation();
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   return (

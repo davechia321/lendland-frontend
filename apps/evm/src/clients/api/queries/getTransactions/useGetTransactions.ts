@@ -30,7 +30,7 @@ const useGetTransactions = (params: TrimmedGetTransactionsInput, options?: Optio
 
   const tokens = useGetTokens();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   return useQuery(

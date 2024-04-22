@@ -40,7 +40,7 @@ export interface Token {
   tokenWrapped?: Token;
 }
 
-export interface VToken extends Omit<Token, 'isNative' | 'asset'> {
+export interface LeToken extends Omit<Token, 'isNative' | 'asset'> {
   decimals: 8; // VBep tokens all have 8 decimals
   underlyingToken: Token;
 }
@@ -82,7 +82,7 @@ export type AssetDistribution =
   | PrimeSimulationDistribution;
 
 export interface Asset {
-  leToken: VToken;
+  leToken: LeToken;
   tokenPriceCents: BigNumber;
   reserveFactor: number;
   collateralFactor: number;
@@ -297,7 +297,7 @@ export type TransactionEvent =
   | 'ProposalCanceled';
 
 export enum TransactionCategory {
-  vtoken = 'vtoken',
+  letoken = 'letoken',
   vai = 'vai',
   vote = 'vote',
 }

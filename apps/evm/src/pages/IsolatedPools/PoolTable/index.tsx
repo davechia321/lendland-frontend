@@ -35,10 +35,10 @@ export const PoolTableUi: React.FC<PoolTableProps> = ({ pools, isFetchingPools }
       pools.map(pool => {
         const { poolTotalSupplyCents, poolTotalBorrowCents } = pool.assets.reduce(
           (acc, item) => ({
-            // poolTotalSupplyCents: acc.poolTotalSupplyCents.plus(item.supplyBalanceCents),
-            // poolTotalBorrowCents: acc.poolTotalBorrowCents.plus(item.borrowBalanceCents),
-            poolTotalSupplyCents: BigNumber(0),
-            poolTotalBorrowCents: BigNumber(0),
+            poolTotalSupplyCents: acc.poolTotalSupplyCents.plus(item.supplyBalanceCents),
+            poolTotalBorrowCents: acc.poolTotalBorrowCents.plus(item.borrowBalanceCents),
+            // poolTotalSupplyCents: BigNumber(0),
+            // poolTotalBorrowCents: BigNumber(0),
           }),
           {
             poolTotalSupplyCents: new BigNumber(0),
@@ -77,10 +77,10 @@ export const PoolTableUi: React.FC<PoolTableProps> = ({ pools, isFetchingPools }
         label: t('pools.poolTable.columns.totalSupply'),
         selectOptionLabel: t('pools.poolTable.columns.totalSupply'),
         align: 'right',
-        renderCell: ({ poolTotalSupplyCents }) => '$0',
-          // formatCentsToReadableValue({
-          //   value: poolTotalSupplyCents,
-          // }),
+        renderCell: ({ poolTotalSupplyCents }) => 
+          formatCentsToReadableValue({
+            value: poolTotalSupplyCents,
+          }),
         sortRows: (rowA, rowB, direction) =>
           direction === 'asc'
             ? rowA.poolTotalSupplyCents.minus(rowB.poolTotalSupplyCents).toNumber()
@@ -91,10 +91,10 @@ export const PoolTableUi: React.FC<PoolTableProps> = ({ pools, isFetchingPools }
         label: t('pools.poolTable.columns.totalBorrow'),
         selectOptionLabel: t('pools.poolTable.columns.totalBorrow'),
         align: 'right',
-        renderCell: ({ poolTotalBorrowCents }) => '$0',
-          // formatCentsToReadableValue({
-          //   value: poolTotalBorrowCents,
-          // }),
+        renderCell: ({ poolTotalBorrowCents }) => 
+          formatCentsToReadableValue({
+            value: poolTotalBorrowCents,
+          }),
         sortRows: (rowA, rowB, direction) =>
           direction === 'asc'
             ? rowA.poolTotalBorrowCents.minus(rowB.poolTotalBorrowCents).toNumber()
@@ -105,10 +105,10 @@ export const PoolTableUi: React.FC<PoolTableProps> = ({ pools, isFetchingPools }
         label: t('pools.poolTable.columns.liquidity'),
         selectOptionLabel: t('pools.poolTable.columns.liquidity'),
         align: 'right',
-        renderCell: ({ poolTotalSupplyCents, poolTotalBorrowCents }) => '$0',
-          // formatCentsToReadableValue({
-          //   value: poolTotalSupplyCents.minus(poolTotalBorrowCents),
-          // }),
+        renderCell: ({ poolTotalSupplyCents, poolTotalBorrowCents }) => 
+          formatCentsToReadableValue({
+            value: poolTotalSupplyCents.minus(poolTotalBorrowCents),
+          }),
         sortRows: (rowA, rowB, direction) => {
           const poolALiquidityCents = rowA.poolTotalSupplyCents.minus(rowA.poolTotalBorrowCents);
           const poolBLiquidityCents = rowB.poolTotalSupplyCents.minus(rowB.poolTotalBorrowCents);
@@ -155,10 +155,10 @@ const PoolTable = () => {
     [poolData?.pools, corePoolComptrollerContractAddress],
   );
 
-  console.log('poolData', JSON.stringify(pools))
+  // console.log('poolData', JSON.stringify(pools))
 
   // @ts-ignore
-  return <PoolTableUi pools={pools} isFetchingPools={false} />;
+  return <PoolTableUi pools={pools} isFetchingPools={isLoading} />;
 };
 
 export default PoolTable;

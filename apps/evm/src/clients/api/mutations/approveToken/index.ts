@@ -15,7 +15,9 @@ const approveToken = async ({
   tokenContract,
   spenderAddress,
   allowance = MAX_UINT256.toFixed(),
-}: ApproveTokenInput): Promise<ApproveTokenOutput> =>
-  tokenContract.approve(spenderAddress, allowance);
+}: ApproveTokenInput): Promise<ApproveTokenOutput> => {
+  console.log("approveToken",spenderAddress, allowance);
+  return tokenContract.approve(spenderAddress, allowance);
+}
 
 export default approveToken;

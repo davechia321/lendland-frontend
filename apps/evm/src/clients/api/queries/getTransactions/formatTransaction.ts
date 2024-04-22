@@ -1,6 +1,6 @@
 import BigNumber from 'bignumber.js';
 
-import type { Token, TransactionCategory, TransactionEvent, VToken } from 'types';
+import type { Token, TransactionCategory, TransactionEvent, LeToken } from 'types';
 import { findTokenByAddress } from 'utilities';
 
 import type { TransactionResponse } from './types';
@@ -12,23 +12,23 @@ const formatTransaction = ({
   defaultToken,
 }: {
   data: TransactionResponse;
-  leTokens: VToken[];
+  leTokens: LeToken[];
   tokens: Token[];
   defaultToken: Token;
 }) => {
-  // check if the tokenAddress is from a VToken
+  // check if the tokenAddress is from a LeToken
   const leToken = findTokenByAddress({
     address: tokenAddress || '',
     tokens: leTokens,
   });
 
-  // if it is, use the VToken decimals and the image from the underlying token
+  // if it is, use the LeToken decimals and the image from the underlying token
   const transactionToken: Token | undefined = leToken
     ? { ...leToken.underlyingToken, decimals: leToken.decimals }
     : // else get the token from tokenAddress
       findTokenByAddress({ address: tokenAddress || '', tokens });
 
-  // if neither is found, use XVS
+  // if neither is found, use LELA
   const token = transactionToken || defaultToken;
 
   return {

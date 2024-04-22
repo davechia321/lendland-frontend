@@ -21,7 +21,7 @@ export type Scalars = {
 };
 
 /**
- * Account is an BNB address, with a list of all leToken markets the account has
+ * Account is an BNB address, with a list of all vToken markets the account has
  * participated in, along with liquidation information.
  *
  */
@@ -41,7 +41,7 @@ export type Account = {
 
 
 /**
- * Account is an BNB address, with a list of all leToken markets the account has
+ * Account is an BNB address, with a list of all vToken markets the account has
  * participated in, along with liquidation information.
  *
  */
@@ -54,7 +54,7 @@ export type AccountTokensArgs = {
 };
 
 /**
- * AccountVToken is a single account within a single leToken market, with data such
+ * AccountVToken is a single account within a single vToken market, with data such
  * as interest earned or paid
  *
  */
@@ -88,7 +88,7 @@ export type AccountVToken = {
 
 
 /**
- * AccountVToken is a single account within a single leToken market, with data such
+ * AccountVToken is a single account within a single vToken market, with data such
  * as interest earned or paid
  *
  */
@@ -102,7 +102,7 @@ export type AccountVTokenBadDebtArgs = {
 
 
 /**
- * AccountVToken is a single account within a single leToken market, with data such
+ * AccountVToken is a single account within a single vToken market, with data such
  * as interest earned or paid
  *
  */
@@ -538,7 +538,7 @@ export enum EventType {
 }
 
 /**
- * Market stores all high level variables for a leToken market
+ * Market stores all high level variables for a vToken market
  *
  */
 export type Market = {
@@ -561,11 +561,11 @@ export type Market = {
   borrowRateMantissa: Scalars['BigInt']['output'];
   /** Number of accounts currently borrowing from this market */
   borrowerCount: Scalars['BigInt']['output'];
-  /** The leToken contract balance of BEP20 or BNB */
+  /** The vToken contract balance of BEP20 or BNB */
   cashMantissa: Scalars['BigInt']['output'];
   /** Collateral factor determining how much one can borrow */
   collateralFactorMantissa: Scalars['BigInt']['output'];
-  /** Exchange rate of tokens / leTokens */
+  /** Exchange rate of tokens / vTokens */
   exchangeRateMantissa: Scalars['BigInt']['output'];
   /** VToken address */
   id: Scalars['ID']['output'];
@@ -573,7 +573,7 @@ export type Market = {
   interestRateModelAddress: Scalars['Bytes']['output'];
   /** Multiplier representing the collateralization after which the borrow is eligible for liquidation */
   liquidationThresholdMantissa: Scalars['BigInt']['output'];
-  /** Name of the leToken */
+  /** Name of the vToken */
   name: Scalars['String']['output'];
   /** Pool the market belongs to */
   pool: Pool;
@@ -603,13 +603,13 @@ export type Market = {
   underlyingPriceCents: Scalars['BigInt']['output'];
   /** Underlying token symbol */
   underlyingSymbol: Scalars['String']['output'];
-  /** leToken decimal length */
+  /** vToken decimal length */
   vTokenDecimals: Scalars['Int']['output'];
 };
 
 
 /**
- * Market stores all high level variables for a leToken market
+ * Market stores all high level variables for a vToken market
  *
  */
 export type MarketAccountsArgs = {
@@ -632,7 +632,7 @@ export type MarketAction = {
   action: Scalars['String']['output'];
   id: Scalars['ID']['output'];
   pauseState: Scalars['Boolean']['output'];
-  leToken: Scalars['Bytes']['output'];
+  vToken: Scalars['Bytes']['output'];
 };
 
 export type MarketAction_Filter = {
@@ -672,7 +672,7 @@ export type MarketAction_Filter = {
   pauseState_in?: InputMaybe<Array<Scalars['Boolean']['input']>>;
   pauseState_not?: InputMaybe<Scalars['Boolean']['input']>;
   pauseState_not_in?: InputMaybe<Array<Scalars['Boolean']['input']>>;
-  leToken?: InputMaybe<Scalars['Bytes']['input']>;
+  vToken?: InputMaybe<Scalars['Bytes']['input']>;
   vToken_contains?: InputMaybe<Scalars['Bytes']['input']>;
   vToken_gt?: InputMaybe<Scalars['Bytes']['input']>;
   vToken_gte?: InputMaybe<Scalars['Bytes']['input']>;
@@ -688,7 +688,7 @@ export enum MarketAction_OrderBy {
   Action = 'action',
   Id = 'id',
   PauseState = 'pauseState',
-  VToken = 'leToken'
+  VToken = 'vToken'
 }
 
 export type Market_Filter = {
@@ -2144,19 +2144,19 @@ export type SubscriptionTransactionsArgs = {
 };
 
 /**
- * An interface for a transfer of any leToken. TransferEvent, MintEvent,
+ * An interface for a transfer of any vToken. TransferEvent, MintEvent,
  * RedeemEvent, and LiquidationEvent all use this interface
  *
  */
 export type Transaction = {
   __typename?: 'Transaction';
-  /** count of leTokens transferred */
+  /** count of vTokens transferred */
   amount: Scalars['BigDecimal']['output'];
   /** Block number */
   blockNumber: Scalars['Int']['output'];
   /** Block time */
   blockTime: Scalars['Int']['output'];
-  /** The account that sent the tokens, usually leToken */
+  /** The account that sent the tokens, usually vToken */
   from: Scalars['Bytes']['output'];
   /** Transaction hash concatenated with log index */
   id: Scalars['ID']['output'];

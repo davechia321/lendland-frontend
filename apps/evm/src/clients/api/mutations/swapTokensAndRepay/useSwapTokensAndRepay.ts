@@ -5,7 +5,7 @@ import { type UseSendTransactionOptions, useSendTransaction } from 'hooks/useSen
 import { useAnalytics } from 'libs/analytics';
 import { useGetSwapRouterContract } from 'libs/contracts';
 import { useChainId } from 'libs/wallet';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 import { callOrThrow, convertMantissaToTokens } from 'utilities';
 
 type TrimmedSwapTokensAndRepayInput = Omit<
@@ -19,7 +19,7 @@ const useSwapTokensAndRepayAndRepay = (
     leToken,
     poolComptrollerAddress,
     poolName,
-  }: { leToken: VToken; poolComptrollerAddress: string; poolName: string },
+  }: { leToken: LeToken; poolComptrollerAddress: string; poolName: string },
   options?: Options,
 ) => {
   const { chainId } = useChainId();

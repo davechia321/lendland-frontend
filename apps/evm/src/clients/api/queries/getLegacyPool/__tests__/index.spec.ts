@@ -63,7 +63,7 @@ const fakeVaiControllerContract = {
 const fakeVenusLensContract = {
   callStatic: {
     vTokenMetadataAll: async () => fakeVenusLensContractResponses.vTokenMetadataAll,
-    vTokenBalancesAll: async () => fakeVTokenBalancesAllOutput,
+    leTokenBalancesAll: async () => fakeVTokenBalancesAllOutput,
   },
 } as unknown as VenusLens;
 

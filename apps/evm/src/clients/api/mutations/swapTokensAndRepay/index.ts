@@ -2,13 +2,13 @@ import type { ContractTransaction } from 'ethers';
 
 import type { SwapRouter } from 'libs/contracts';
 import { VError } from 'libs/errors';
-import type { Swap, VToken } from 'types';
+import type { Swap, LeToken } from 'types';
 import { generateTransactionDeadline } from 'utilities';
 
 export interface SwapTokensAndRepayInput {
   swapRouterContract: SwapRouter;
   swap: Swap;
-  leToken: VToken;
+  leToken: LeToken;
   isRepayingFullLoan: boolean;
 }
 

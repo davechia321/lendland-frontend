@@ -129,7 +129,7 @@ export const HeaderUi: React.FC<HeaderProps & HeaderContainerProps> = ({
 const Header: React.FC<HeaderProps> = ({ className }) => {
   const { accountAddress } = useAccountAddress();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { data: venusVaiVaultDailyRateData } = useGetVenusVaiVaultDailyRate();
@@ -141,9 +141,9 @@ const Header: React.FC<HeaderProps> = ({ className }) => {
   const dailyXvsDistributedTokens = useMemo(
     () =>
       (getLegacyPoolData?.pool.assets || []).reduce((acc, asset) => {
-        // Note: assets from the legacy pool only yield XVS, hence why we only
+        // Note: assets from the legacy pool only yield LELA, hence why we only
         // take the first distribution token in consideration (which will
-        // always be XVS here)
+        // always be LELA here)
         const supplyXvsDistribution = asset.supplyDistributions[0] as RewardDistributorDistribution;
         const borrowXvsDistribution = asset.borrowDistributions[0] as RewardDistributorDistribution;
 

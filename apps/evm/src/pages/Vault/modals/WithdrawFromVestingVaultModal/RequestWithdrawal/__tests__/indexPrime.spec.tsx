@@ -98,7 +98,7 @@ describe('RequestWithdrawal - Feature enabled: Prime', () => {
 
     await waitFor(() =>
       expect(getByTestId(TEST_IDS.noticeWarning).textContent).toMatchInlineSnapshot(
-        '"You will lose your Prime token if you withdraw this amount, as your stake in the XVS vault will go below the minimum required of 30.00 XVS to be eligible for Prime."',
+        '"You will lose your Prime token if you withdraw this amount, as your stake in the LELA vault will go below the minimum required of 30.00 LELA to be eligible for Prime."',
       ),
     );
 

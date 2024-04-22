@@ -88,7 +88,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -116,7 +116,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0.000017922551820426",
@@ -184,7 +184,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -212,7 +212,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "45.68893393622015",
@@ -283,7 +283,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -296,7 +296,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -348,7 +348,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.7231550348e-8",
@@ -361,7 +361,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.6785795803e-8",
@@ -413,7 +413,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.586617627508203",
@@ -426,7 +426,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.2021089195152443",
@@ -479,7 +479,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -492,7 +492,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -543,7 +543,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.953386800024238",
@@ -571,7 +571,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.964083466173051",
@@ -637,7 +637,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "4.192694483427073",
@@ -650,7 +650,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "4.220287018091851",
@@ -701,7 +701,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "10.365620024502476",
@@ -714,7 +714,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "10.168673305412646",
@@ -765,7 +765,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "7.022984166123436",
@@ -793,7 +793,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "7.00935814799768",
@@ -859,7 +859,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "3.931182277801093",
@@ -872,7 +872,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "9.81571177120566",
@@ -923,7 +923,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0.13446456214232239",
@@ -936,7 +936,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "13.735341750660979",
@@ -988,7 +988,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "3.546717628362228",
@@ -1001,7 +1001,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1013.2384198844101",
@@ -1052,7 +1052,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -1065,7 +1065,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -1116,7 +1116,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.6909858332211156",
@@ -1129,7 +1129,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "89.24307798725238",
@@ -1180,7 +1180,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -1193,7 +1193,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -1244,7 +1244,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.2887469697e-8",
@@ -1257,7 +1257,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1.9053980615e-8",
@@ -1309,7 +1309,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -1322,7 +1322,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -1374,7 +1374,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -1387,7 +1387,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -1438,7 +1438,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "41.961194715796914",
@@ -1451,7 +1451,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "34.72379901992024",
@@ -1504,7 +1504,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "5344.34322686804",
@@ -1517,7 +1517,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "5794.62716979993",
@@ -1570,7 +1570,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1704.9067707971976",
@@ -1583,7 +1583,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1636.6205893309825",
@@ -1636,7 +1636,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "262.6700253562632",
@@ -1649,7 +1649,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -1702,7 +1702,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1489.8902798361287",
@@ -1715,7 +1715,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -1823,7 +1823,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -1851,7 +1851,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0.000017922551820426",
@@ -1919,7 +1919,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -1947,7 +1947,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "45.68893393622015",
@@ -2018,7 +2018,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -2031,7 +2031,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -2083,7 +2083,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.7231550348e-8",
@@ -2096,7 +2096,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.6785795803e-8",
@@ -2148,7 +2148,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.586617627508203",
@@ -2161,7 +2161,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.2021089195152443",
@@ -2214,7 +2214,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -2227,7 +2227,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -2278,7 +2278,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.953386800024238",
@@ -2306,7 +2306,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.964083466173051",
@@ -2372,7 +2372,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "4.192694483427073",
@@ -2385,7 +2385,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "4.220287018091851",
@@ -2436,7 +2436,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "10.365620024502476",
@@ -2449,7 +2449,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "10.168673305412646",
@@ -2500,7 +2500,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "7.022984166123436",
@@ -2528,7 +2528,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "7.00935814799768",
@@ -2594,7 +2594,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "3.931182277801093",
@@ -2607,7 +2607,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "9.81571177120566",
@@ -2658,7 +2658,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0.13446456214232239",
@@ -2671,7 +2671,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "13.735341750660979",
@@ -2723,7 +2723,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "3.546717628362228",
@@ -2736,7 +2736,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1013.2384198844101",
@@ -2787,7 +2787,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -2800,7 +2800,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -2851,7 +2851,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.6909858332211156",
@@ -2864,7 +2864,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "89.24307798725238",
@@ -2915,7 +2915,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -2928,7 +2928,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "0",
@@ -2979,7 +2979,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "2.2887469697e-8",
@@ -2992,7 +2992,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1.9053980615e-8",
@@ -3044,7 +3044,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -3057,7 +3057,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -3109,7 +3109,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -3122,7 +3122,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -3173,7 +3173,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "41.961194715796914",
@@ -3186,7 +3186,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "34.72379901992024",
@@ -3239,7 +3239,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "5344.34322686804",
@@ -3252,7 +3252,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "5794.62716979993",
@@ -3305,7 +3305,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1704.9067707971976",
@@ -3318,7 +3318,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1636.6205893309825",
@@ -3371,7 +3371,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "262.6700253562632",
@@ -3384,7 +3384,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",
@@ -3437,7 +3437,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1489.8902798361287",
@@ -3450,7 +3450,7 @@ export const isolatedPoolsData = [
                   token: {
                     address: "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
                     decimals: 18,
-                    symbol: "XVS",
+                    symbol: "LELA",
                     asset: "/assets/lela.png",
                   },
                   apyPercentage: "1000000",

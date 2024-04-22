@@ -20,7 +20,7 @@ export const getTokenContract = ({ token, signerOrProvider }: GetTokenContractIn
     signerOrProvider,
   };
 
-  if (token.symbol === 'XVS') {
+  if (token.symbol === 'LELA') {
     return getXvsContract(input);
   }
 

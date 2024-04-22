@@ -9,7 +9,7 @@ import FunctionKey from 'constants/functionKey';
 import { useGetChainMetadata } from 'hooks/useGetChainMetadata';
 import { getJumpRateModelContract, getJumpRateModelV2Contract } from 'libs/contracts';
 import { useChainId, useProvider } from 'libs/wallet';
-import type { Asset, ChainId, VToken } from 'types';
+import type { Asset, ChainId, LeToken } from 'types';
 import { callOrThrow } from 'utilities';
 
 export type UseGetVTokenApySimulationsQueryKey = [
@@ -32,7 +32,7 @@ const useGetVTokenApySimulations = (
     isIsolatedPoolMarket,
   }: {
     asset: Asset | undefined;
-    leToken: VToken;
+    leToken: LeToken;
     isIsolatedPoolMarket: boolean;
   },
   options?: Options,

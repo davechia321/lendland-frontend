@@ -6,7 +6,7 @@ import getVTokenInterestRateModel, {
 import FunctionKey from 'constants/functionKey';
 import { useGetVTokenContract } from 'libs/contracts';
 import { useChainId } from 'libs/wallet';
-import type { ChainId, VToken } from 'types';
+import type { ChainId, LeToken } from 'types';
 import { callOrThrow } from 'utilities';
 
 export type UseGetVTokenInterestRateModelQueryKey = [
@@ -22,7 +22,7 @@ type Options = QueryObserverOptions<
   UseGetVTokenInterestRateModelQueryKey
 >;
 
-const useGetVTokenInterestRateModel = ({ leToken }: { leToken: VToken }, options?: Options) => {
+const useGetVTokenInterestRateModel = ({ leToken }: { leToken: LeToken }, options?: Options) => {
   const { chainId } = useChainId();
   const vTokenContract = useGetVTokenContract({ leToken });
 

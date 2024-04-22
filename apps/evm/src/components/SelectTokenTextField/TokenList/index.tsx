@@ -19,7 +19,7 @@ export interface TokenListProps {
   'data-testid'?: string;
 }
 
-const commonTokenSymbols = ['XVS', 'BNB', 'USDT', 'BTCB'];
+const commonTokenSymbols = ['LELA', 'BNB', 'USDT', 'BTCB'];
 
 export const TokenList: React.FC<TokenListProps> = ({
   tokenBalances,

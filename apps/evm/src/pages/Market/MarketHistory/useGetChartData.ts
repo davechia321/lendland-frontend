@@ -3,9 +3,9 @@ import { useMemo } from 'react';
 
 import { useGetMarketHistory } from 'clients/api';
 import type { ApyChartProps } from 'components/charts/ApyChart';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 
-const useGetChartData = ({ leToken }: { leToken: VToken }) => {
+const useGetChartData = ({ leToken }: { leToken: LeToken }) => {
   const {
     isLoading,
     data: marketSnapshotsData = {

@@ -2,7 +2,7 @@
 import { Modal, type ModalProps, type TabContent, Tabs, TokenIconWithSymbol } from 'components';
 import AssetAccessor from 'containers/AssetAccessor';
 import { useTranslation } from 'libs/translations';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 
 import BorrowForm from './BorrowForm';
 import RepayForm from './RepayForm';
@@ -11,7 +11,7 @@ import WithdrawForm from './WithdrawForm';
 
 export interface OperationModalProps {
   onClose: ModalProps['handleClose'];
-  leToken: VToken;
+  leToken: LeToken;
   poolComptrollerAddress: string;
   initialActiveTabIndex?: number;
 }

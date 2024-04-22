@@ -10,7 +10,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '0',
     blockNumber: 19636734,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0x08e0A5575De71037aE36AbfAfb516595fE68e5e4',
     timestamp: 1677583364669,
@@ -22,7 +22,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '499999979046',
     blockNumber: 19636720,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0xD4aDbd5ed497c7720127Bfe9b05D725aC72ae2a9',
     timestamp: 1677583364669,
@@ -34,7 +34,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '5000000000000000000000',
     blockNumber: 19632326,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0x2E7222e51c0f6e98610A1543Aa3836E092CDe62c',
     timestamp: 1677583364669,
@@ -46,7 +46,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '39000000000000000000',
     blockNumber: 19625976,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Mint',
     from: '0x7D011896EAF0D59a4Da7CD9573F4F15AB5123Ab2',
     timestamp: 1677583364669,
@@ -58,7 +58,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '3332250000000000000000000',
     blockNumber: 19614816,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Redeem',
     from: '0xa60dF6af57fb55c62511cA96eD6dA0AfE977436b',
     timestamp: 1677583364669,
@@ -70,7 +70,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '15495139729223118',
     blockNumber: 19614805,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0x2E7222e51c0f6e98610A1543Aa3836E092CDe62c',
     timestamp: 1677583364669,
@@ -82,7 +82,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '1000000000000000000',
     blockNumber: 19614713,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Redeem',
     from: '0xa60dF6af57fb55c62511cA96eD6dA0AfE977436b',
     timestamp: 1677583364669,
@@ -94,7 +94,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '8000000000000000000000',
     blockNumber: 19614700,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Mint',
     from: '0xa60dF6af57fb55c62511cA96eD6dA0AfE977436b',
     timestamp: 1677583364669,
@@ -106,7 +106,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '39365649572954',
     blockNumber: 19612497,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Mint',
     from: '0x8eE02B3FeCcae787992c4790bc31b350E7d1F382',
     timestamp: 1677583364669,
@@ -118,7 +118,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '2036811601414153',
     blockNumber: 19606971,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Borrow',
     from: '0xB4A5A75A3cA76CF0939EF4A1fFb5DF3432F80e96',
     timestamp: 1677583364669,
@@ -130,7 +130,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '2000000000000000000000',
     blockNumber: 19606940,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Mint',
     from: '0xB4A5A75A3cA76CF0939EF4A1fFb5DF3432F80e96',
     timestamp: 1677583364669,
@@ -142,7 +142,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '1255762298411977',
     blockNumber: 19605600,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0x08e0A5575De71037aE36AbfAfb516595fE68e5e4',
     timestamp: 1677583364669,
@@ -154,7 +154,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '63969210214200',
     blockNumber: 19605119,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Mint',
     from: '0x1A310A642C1B9Ace2e61ACbA9408DcFD27100E46',
     timestamp: 1677583364669,
@@ -166,7 +166,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '68256811',
     blockNumber: 19589102,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0x2D7A3Ae4FC2aaF3852244032F6aCFd2C1b953c5B',
     timestamp: 1677583364669,
@@ -178,7 +178,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '148302657892509813122',
     blockNumber: 19589089,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0x1bD8Aa256b500f260855DE5A307b735aeF25f96a',
     timestamp: 1677583364669,
@@ -190,7 +190,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '68426113815486080',
     blockNumber: 19589043,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Mint',
     from: '0xdD8C11CEedB110eC42b467D5861252dA9130Bf6C',
     timestamp: 1677583364669,
@@ -202,7 +202,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '800000000000000000',
     blockNumber: 19588967,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0xb6e9322C49FD75a367Fcb17B0Fcd62C5070EbCBe',
     timestamp: 1677583364669,
@@ -214,7 +214,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '277449960',
     blockNumber: 19588945,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0x2E7222e51c0f6e98610A1543Aa3836E092CDe62c',
     timestamp: 1677583364669,
@@ -226,7 +226,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '159200000000000000000',
     blockNumber: 19588667,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Redeem',
     from: '0x6DffAF09502CD4a9DfcB09436593D13aeC921ffD',
     timestamp: 1677583364669,
@@ -238,7 +238,7 @@ export const transactionResponse: TransactionResponse[] = [
   {
     amountMantissa: '3936585693',
     blockNumber: 19588665,
-    category: 'vtoken',
+    category: 'letoken',
     event: 'Transfer',
     from: '0x8485F50a695262C84f06679Ea9Ea697Aae7227dE',
     timestamp: 1677583364669,

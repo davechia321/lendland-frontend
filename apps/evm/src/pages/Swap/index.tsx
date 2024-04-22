@@ -366,7 +366,7 @@ const SwapPage: React.FC = () => {
 
   const tokens = useGetTokens();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
   const bnb = useGetToken({
     symbol: 'BNB',

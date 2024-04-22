@@ -2,10 +2,10 @@ import type BigNumber from 'bignumber.js';
 import type { ContractTransaction, Signer } from 'ethers';
 
 import { type VBnb, getVTokenContract } from 'libs/contracts';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 
 export interface SupplyInput {
-  leToken: VToken;
+  leToken: LeToken;
   amountMantissa: BigNumber;
   signer: Signer;
 }

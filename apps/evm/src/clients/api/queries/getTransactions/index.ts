@@ -1,12 +1,12 @@
 import { VError } from 'libs/errors';
-import type { Token, Transaction, TransactionEvent, VToken } from 'types';
+import type { Token, Transaction, TransactionEvent, LeToken } from 'types';
 import { restService } from 'utilities';
 
 import formatTransaction from './formatTransaction';
 import type { TransactionResponse } from './types';
 
 export interface GetTransactionsInput {
-  leTokens: VToken[];
+  leTokens: LeToken[];
   tokens: Token[];
   defaultToken: Token;
   page?: number;

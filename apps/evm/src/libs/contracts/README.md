@@ -11,7 +11,7 @@ const legacyPoolComptrollerContract = useGetLegacyPoolComptrollerContract();
 
 // Fetch data
 if (legacyPoolComptrollerContract) {
-  const vTokenAddresses = await legacyPoolComptrollerContract.getAllMarkets();
+  const leTokenAddresses = await legacyPoolComptrollerContract.getAllMarkets();
 }
 
 // Initialize contract instance with a signer

@@ -15,7 +15,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -108,7 +108,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -139,7 +139,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -252,7 +252,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -271,7 +271,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -290,7 +290,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -322,7 +322,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -360,7 +360,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -499,7 +499,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -657,7 +657,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -695,7 +695,7 @@ const _abi = [
     inputs: [
       {
         indexed: true,
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -820,7 +820,7 @@ const _abi = [
     constant: false,
     inputs: [
       {
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -948,7 +948,7 @@ const _abi = [
     constant: false,
     inputs: [
       {
-        internalType: "contract VToken[]",
+        internalType: "contract LeToken[]",
         name: "leTokens",
         type: "address[]",
       },
@@ -968,7 +968,7 @@ const _abi = [
     constant: false,
     inputs: [
       {
-        internalType: "contract VToken[]",
+        internalType: "contract LeToken[]",
         name: "leTokens",
         type: "address[]",
       },
@@ -1170,7 +1170,7 @@ const _abi = [
     constant: false,
     inputs: [
       {
-        internalType: "contract VToken[]",
+        internalType: "contract LeToken[]",
         name: "leTokens",
         type: "address[]",
       },
@@ -1210,7 +1210,7 @@ const _abi = [
     constant: false,
     inputs: [
       {
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -1244,7 +1244,7 @@ const _abi = [
     name: "accountAssets",
     outputs: [
       {
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "",
         type: "address",
       },
@@ -1306,7 +1306,7 @@ const _abi = [
     name: "allMarkets",
     outputs: [
       {
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "",
         type: "address",
       },
@@ -1442,7 +1442,7 @@ const _abi = [
         type: "address",
       },
       {
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "leToken",
         type: "address",
       },
@@ -1468,7 +1468,7 @@ const _abi = [
         type: "address[]",
       },
       {
-        internalType: "contract VToken[]",
+        internalType: "contract LeToken[]",
         name: "leTokens",
         type: "address[]",
       },
@@ -1503,7 +1503,7 @@ const _abi = [
         type: "address",
       },
       {
-        internalType: "contract VToken[]",
+        internalType: "contract LeToken[]",
         name: "leTokens",
         type: "address[]",
       },
@@ -1538,7 +1538,7 @@ const _abi = [
         type: "address[]",
       },
       {
-        internalType: "contract VToken[]",
+        internalType: "contract LeToken[]",
         name: "leTokens",
         type: "address[]",
       },
@@ -1847,7 +1847,7 @@ const _abi = [
     name: "getAllMarkets",
     outputs: [
       {
-        internalType: "contract VToken[]",
+        internalType: "contract LeToken[]",
         name: "",
         type: "address[]",
       },
@@ -1868,7 +1868,7 @@ const _abi = [
     name: "getAssetsIn",
     outputs: [
       {
-        internalType: "contract VToken[]",
+        internalType: "contract LeToken[]",
         name: "",
         type: "address[]",
       },

@@ -26,7 +26,7 @@ exports[`pages/Swap/useGetSwapInfo > exactAmountIn > returns swap in correct for
       "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
       "asset": "/src/libs/tokens/img/lela.svg",
       "decimals": 18,
-      "symbol": "XVS",
+      "symbol": "LELA",
     },
   },
 }
@@ -57,7 +57,7 @@ exports[`pages/Swap/useGetSwapInfo > exactAmountOut > returns swap in correct fo
       "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
       "asset": "/src/libs/tokens/img/lela.svg",
       "decimals": 18,
-      "symbol": "XVS",
+      "symbol": "LELA",
     },
     "toTokenAmountReceivedMantissa": "500000000000000000",
   },

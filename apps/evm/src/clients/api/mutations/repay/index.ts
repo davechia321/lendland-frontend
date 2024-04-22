@@ -3,12 +3,12 @@ import type { ContractTransaction, Signer } from 'ethers';
 
 import MAX_UINT256 from 'constants/maxUint256';
 import { type Maximillion, type VBnb, getVTokenContract } from 'libs/contracts';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 import { callOrThrow } from 'utilities';
 
 export interface RepayInput {
   signer: Signer;
-  leToken: VToken;
+  leToken: LeToken;
   amountMantissa: BigNumber;
   isRepayingFullLoan: boolean;
   maximillionContract?: Maximillion;
@@ -24,7 +24,7 @@ const repayFullBnbLoan = async ({
   signer,
   maximillionContract,
 }: {
-  leToken: VToken;
+  leToken: LeToken;
   amountMantissa: BigNumber;
   signer: Signer;
   maximillionContract: Maximillion;
@@ -49,7 +49,8 @@ const repay = async ({
     const vTokenContract = getVTokenContract({ leToken, signerOrProvider: signer });
 
     return vTokenContract.repayBorrow(
-      isRepayingFullLoan ? MAX_UINT256.toFixed() : amountMantissa.toFixed(),
+      isRepayingFullLoan ? MAX_UINT256.toFixed() : amountMantissa.toFixed()
+      ,[]
     );
   }
 

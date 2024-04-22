@@ -72,12 +72,6 @@ const getIsolatedPools = async ({
     primeContract?.MINIMUM_STAKED_XVS(),
     accountAddress ? primeContract?.tokens(accountAddress) : undefined,
   ]);
-  console.log("poolResults", poolResults);
-  console.log("poolParticipantsCountResult", poolParticipantsCountResult);
-  console.log("currentBlockNumberResult", currentBlockNumberResult);
-  console.log("primeVTokenAddressesResult", primeVTokenAddressesResult);
-  console.log("primeMinimumXvsToStakeResult", primeMinimumXvsToStakeResult);
-  console.log("userPrimeTokenResult", userPrimeTokenResult);
   if (poolResults.status === 'rejected') {
     throw new Error(poolResults.reason);
   }
@@ -97,29 +91,28 @@ const getIsolatedPools = async ({
       !areAddressesEqual(poolResult.comptroller, LST_POOL_COMPTROLLER_ADDRESS),
   );
 
-  console.log("filteredPoolResults", filteredPoolResults);
   // Extract token records and addresses
-  const [vTokenAddresses, underlyingTokens, underlyingTokenAddresses] = filteredPoolResults.reduce<
+  const [leTokenAddresses, underlyingTokens, underlyingTokenAddresses] = filteredPoolResults.reduce<
     [string[], Token[], string[]]
   >(
     (acc, poolResult) => {
-      const newVTokenAddresses: string[] = [];
+      const newLeTokenAddresses: string[] = [];
       const newUnderlyingTokens: Token[] = [];
       const newUnderlyingTokenAddresses: string[] = [];
 
-      poolResult.leTokens.forEach(vTokenMetaData => {
+      poolResult.leTokens.forEach(leTokenMetaData => {
         const underlyingToken = findTokenByAddress({
-          address: vTokenMetaData.underlyingAssetAddress,
+          address: leTokenMetaData.underlyingAssetAddress,
           tokens,
         });
 
         if (!underlyingToken) {
-          logError(`Record missing for underlying token: ${vTokenMetaData.underlyingAssetAddress}`);
+          logError(`Record missing for underlying token: ${leTokenMetaData.underlyingAssetAddress}`);
           return;
         }
 
-        if (!newVTokenAddresses.includes(vTokenMetaData.leToken)) {
-          newVTokenAddresses.push(vTokenMetaData.leToken.toLowerCase());
+        if (!newLeTokenAddresses.includes(leTokenMetaData.leToken)) {
+          newLeTokenAddresses.push(leTokenMetaData.leToken.toLowerCase());
         }
 
         if (
@@ -136,14 +129,13 @@ const getIsolatedPools = async ({
       });
 
       return [
-        acc[0].concat(newVTokenAddresses),
+        acc[0].concat(newLeTokenAddresses),
         acc[1].concat(newUnderlyingTokens),
         acc[2].concat(newUnderlyingTokenAddresses),
       ];
     },
     [[], [], []],
   );
-
   // Extract Prime data
   const primeVTokenAddresses = extractSettledPromiseValue(primeVTokenAddressesResult) || [];
   const primeMinimumXvsToStakeMantissa = extractSettledPromiseValue(primeMinimumXvsToStakeResult);
@@ -172,7 +164,7 @@ const getIsolatedPools = async ({
   const settledGetAssetsInPromises = Promise.allSettled(getAssetsInPromises);
   const settledUserPromises = Promise.allSettled([
     accountAddress
-      ? poolLensContract.callStatic.vTokenBalancesAll(vTokenAddresses, accountAddress)
+      ? poolLensContract.callStatic.leTokenBalancesAll(leTokenAddresses, accountAddress)
       : undefined,
     accountAddress
       ? getTokenBalances({

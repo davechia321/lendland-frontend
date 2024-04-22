@@ -229,7 +229,7 @@ const AppRoutes = () => {
 
         {/* {xvsRouteEnabled && (
           <Route
-            path={Subdirectory.XVS}
+            path={Subdirectory.LELA}
             element={
               <PageSuspense>
                 <Xvs />

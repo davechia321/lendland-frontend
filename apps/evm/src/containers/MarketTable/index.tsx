@@ -11,16 +11,16 @@ import type { Pool } from "types";
 import { useStyles } from "./styles";
 import type { ColumnKey, PoolAsset } from "./types";
 import useGenerateColumns from "./useGenerateColumns";
-import { poolAssets as _poolAssets } from '../../../data/dashboardData'
+// import { poolAssets as _poolAssets } from '../../../data/dashboardData'
 
 export interface MarketTableProps
   extends Partial<
-      Omit<
-        TableProps<PoolAsset>,
-        "columns" | "rowKeyIndex" | "breakpoint" | "initialOrder"
-      >
-    >,
-    Pick<TableProps<PoolAsset>, "breakpoint"> {
+    Omit<
+      TableProps<PoolAsset>,
+      "columns" | "rowKeyIndex" | "breakpoint" | "initialOrder"
+    >
+  >,
+  Pick<TableProps<PoolAsset>, "breakpoint"> {
   pools: Pool[];
   columns: ColumnKey[];
   initialOrder?: {
@@ -65,28 +65,27 @@ export const MarketTable: React.FC<MarketTableProps> = ({
     }
   };
 
-  const poolAssets: any = useMemo(() => {
-    if (isPoolPage) {
-      return _poolAssets.filter(pool => pool.pool.name === "LendLand Core Pool")
-    }
-    if (currentPool !== 'All') {
-      return _poolAssets.filter(pool => pool.pool.name === currentPool)
-    }
-    return _poolAssets;
-  }, [currentPool]);
+  // const poolAssets: any = useMemo(() => {
+  //   if (isPoolPage) {
+  //     return _poolAssets.filter(pool => pool.pool.name === "LendLand Core Pool")
+  //   }
+  //   if (currentPool !== 'All') {
+  //     return _poolAssets.filter(pool => pool.pool.name === currentPool)
+  //   }
+  //   return _poolAssets;
+  // }, [currentPool]);
 
-  // const __poolAssets = useMemo(
-  //   () =>
-  //     pools.reduce((acc, pool) => {
-  //       const newPoolAssets: PoolAsset[] = pool.assets.map((asset) => ({
-  //         ...asset,
-  //         pool,
-  //       }));
-
-  //       return acc.concat(newPoolAssets);
-  //     }, [] as PoolAsset[]),
-  //   [pools]
-  // );
+  const poolAssets = useMemo(
+    () =>
+      pools.reduce((acc, pool) => {
+        const newPoolAssets: PoolAsset[] = pool.assets.map((asset) => ({
+          ...asset,
+          pool,
+        }));
+        return acc.concat(newPoolAssets);
+      }, [] as PoolAsset[]),
+    [pools]
+  );
 
   const columns = useGenerateColumns({
     columnKeys,
@@ -147,15 +146,13 @@ export const MarketTable: React.FC<MarketTableProps> = ({
         rowKeyExtractor={(row) =>
           `market-table-row-${marketType}-${row.leToken.address}`
         }
-        // NOTE: disable functionality for now
-        // rowOnClick={getRowHref ? undefined : rowOnClick}
-        rowOnClick={undefined}
+        rowOnClick={getRowHref ? undefined : rowOnClick}
         getRowHref={getRowHref}
         initialOrder={formattedInitialOrder}
         {...otherTableProps}
       />
 
-      <CollateralModal />
+      {/* <CollateralModal /> */}
       <OperationModal />
     </div>
   );

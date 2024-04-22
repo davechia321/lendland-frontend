@@ -1,7 +1,7 @@
 export enum Subdirectory {
   DASHBOARD = '',
   ACCOUNT = 'account',
-  // XVS = 'lela',
+  // LELA = 'lela',
   LELA = 'lela',
   CORE_POOL = 'core-pool',
   ISOLATED_POOL = 'pool/:poolComptrollerAddress',
@@ -31,7 +31,7 @@ const routeSubdirectories = {
   dashboardPrimeCalculator: [Subdirectory.DASHBOARD, Subdirectory.PRIME_CALCULATOR],
   account: [Subdirectory.ACCOUNT],
   accountPrimeCalculator: [Subdirectory.ACCOUNT, Subdirectory.PRIME_CALCULATOR],
-  // lela: [Subdirectory.XVS],
+  // lela: [Subdirectory.LELA],
   lela: [Subdirectory.LELA],
   isolatedPools: [Subdirectory.ISOLATED_POOLS],
   corePool: [Subdirectory.CORE_POOL],

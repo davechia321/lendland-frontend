@@ -64,7 +64,7 @@ describe('Swap', () => {
     });
 
     await waitFor(() => expect(getByText('200.00K BNB')));
-    await waitFor(() => expect(getByText('10.00K XVS')));
+    await waitFor(() => expect(getByText('10.00K LELA')));
   });
 
   it('updates toToken when changing fromToken for toToken', () => {
@@ -72,7 +72,7 @@ describe('Swap', () => {
       accountAddress: fakeAccountAddress,
     });
 
-    // Since the initial toToken is XVS, we change fromToken for XVS
+    // Since the initial toToken is LELA, we change fromToken for LELA
     selectToken({
       container,
       selectTokenTextFieldTestId: TEST_IDS.fromTokenSelectTokenTextField,
@@ -96,7 +96,7 @@ describe('Swap', () => {
       ).textContent,
     ).toBe(lela.symbol);
 
-    // Revert toToken back to XVS
+    // Revert toToken back to LELA
     selectToken({
       container,
       selectTokenTextFieldTestId: TEST_IDS.toTokenSelectTokenTextField,
@@ -280,7 +280,7 @@ describe('Swap', () => {
     );
     await waitFor(() => expect(submitButtonText.closest('button')).toBeDisabled());
 
-    // Change fromToken to XVS
+    // Change fromToken to LELA
     selectToken({
       container,
       selectTokenTextFieldTestId: TEST_IDS.fromTokenSelectTokenTextField,
@@ -331,7 +331,7 @@ describe('Swap', () => {
       accountAddress: fakeAccountAddress,
     });
 
-    // Change fromToken to XVS
+    // Change fromToken to LELA
     selectToken({
       container,
       selectTokenTextFieldTestId: TEST_IDS.fromTokenSelectTokenTextField,

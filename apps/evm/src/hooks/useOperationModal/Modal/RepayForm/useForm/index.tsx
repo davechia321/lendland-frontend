@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 
 import useIsMounted from 'hooks/useIsMounted';
 import { displayMutationError } from 'libs/errors';
-import type { Swap, SwapError, Token, VToken } from 'types';
+import type { Swap, SwapError, Token, LeToken } from 'types';
 import { convertMantissaToTokens } from 'utilities';
 
 import calculatePercentageOfUserBorrowBalance from '../calculatePercentageOfUserBorrowBalance';
@@ -13,9 +13,9 @@ import useFormValidation from './useFormValidation';
 export * from './types';
 
 export interface UseFormInput {
-  toVToken: VToken;
+  toVToken: LeToken;
   onSubmit: (input: {
-    toVToken: VToken;
+    toVToken: LeToken;
     fromToken: Token;
     fromTokenAmountTokens: string;
     swap?: Swap;

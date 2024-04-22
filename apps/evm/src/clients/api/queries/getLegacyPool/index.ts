@@ -43,7 +43,7 @@ const getLegacyPool = async ({
     // Fetch main markets to get the supplier and borrower counts
     // TODO: fetch borrower and supplier counts from subgraph once available
     getLegacyPoolMarkets({ lela }),
-    // Fetch XVS price
+    // Fetch LELA price
     resilientOracleContract.getPrice(lela.address),
     // Prime related calls
     primeContract?.getAllMarkets(),
@@ -66,32 +66,32 @@ const getLegacyPool = async ({
     throw new Error(xvsPriceMantissaResult.reason);
   }
 
-  const vTokenAddresses = marketsResult.value;
+  const leTokenAddresses = marketsResult.value;
   const primeVTokenAddresses = extractSettledPromiseValue(primeVTokenAddressesResult) || [];
   const primeMinimumXvsToStakeMantissa = extractSettledPromiseValue(primeMinimumXvsToStakeResult);
   const isUserPrime = extractSettledPromiseValue(userPrimeTokenResult)?.exists || false;
 
   // Fetch underlying token prices
   const underlyingTokenPricePromises = Promise.allSettled(
-    vTokenAddresses.map(vTokenAddress => resilientOracleContract.getUnderlyingPrice(vTokenAddress)),
+    leTokenAddresses.map(vTokenAddress => resilientOracleContract.getUnderlyingPrice(vTokenAddress)),
   );
 
   // Fetch leToken borrow and supply caps
   const borrowCapsPromises = Promise.allSettled(
-    vTokenAddresses.map(vTokenAddress => legacyPoolComptrollerContract.borrowCaps(vTokenAddress)),
+    leTokenAddresses.map(vTokenAddress => legacyPoolComptrollerContract.borrowCaps(vTokenAddress)),
   );
   const supplyCapsPromises = Promise.allSettled(
-    vTokenAddresses.map(vTokenAddress => legacyPoolComptrollerContract.supplyCaps(vTokenAddress)),
+    leTokenAddresses.map(vTokenAddress => legacyPoolComptrollerContract.supplyCaps(vTokenAddress)),
   );
 
   // Fetch leToken borrow and supply speeds
   const xvsBorrowSpeedPromises = Promise.allSettled(
-    vTokenAddresses.map(vTokenAddress =>
+    leTokenAddresses.map(vTokenAddress =>
       legacyPoolComptrollerContract.venusBorrowSpeeds(vTokenAddress),
     ),
   );
   const xvsSupplySpeedPromises = Promise.allSettled(
-    vTokenAddresses.map(vTokenAddress =>
+    leTokenAddresses.map(vTokenAddress =>
       legacyPoolComptrollerContract.venusSupplySpeeds(vTokenAddress),
     ),
   );
@@ -99,10 +99,10 @@ const getLegacyPool = async ({
   // Fetch leToken meta data and user balance
   const vTokenMetaDataPromises = Promise.allSettled([
     // Fetch leToken data
-    venusLensContract.callStatic.vTokenMetadataAll(vTokenAddresses),
+    venusLensContract.callStatic.vTokenMetadataAll(leTokenAddresses),
     // Fetch user leToken balances
     accountAddress
-      ? venusLensContract.callStatic.vTokenBalancesAll(vTokenAddresses, accountAddress)
+      ? venusLensContract.callStatic.leTokenBalancesAll(leTokenAddresses, accountAddress)
       : undefined,
   ]);
 

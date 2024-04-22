@@ -1,6 +1,6 @@
 import type BigNumber from 'bignumber.js';
 
-import type { AssetDistribution, Token, VToken } from 'types';
+import type { AssetDistribution, Token, LeToken } from 'types';
 import { formatRewardDistribution, multiplyMantissaDaily } from 'utilities';
 
 export interface FormatDistributionsInput {
@@ -9,7 +9,7 @@ export interface FormatDistributionsInput {
   balanceDollars: BigNumber;
   xvsPriceDollars: BigNumber;
   lela: Token;
-  leToken: VToken;
+  leToken: LeToken;
   primeApy?: BigNumber;
 }
 

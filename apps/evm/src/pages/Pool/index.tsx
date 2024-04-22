@@ -38,49 +38,49 @@ export const PoolUi: React.FC<PoolUiProps> = ({ pool }) => {
     return [
       {
         label: t('pool.header.totalSupplyLabel'),
-        // value: formatCentsToReadableValue({
-        //   value: totalSupplyCents,
-        // }),
-        value: '0'
+        value: formatCentsToReadableValue({
+          value: totalSupplyCents,
+        }),
+        // value: '0'
       },
       {
         label: t('pool.header.totalBorrowLabel'),
-        // value: formatCentsToReadableValue({
-        //   value: totalBorrowCents,
-        // }),
-        value: '0'
+        value: formatCentsToReadableValue({
+          value: totalBorrowCents,
+        }),
+        // value: '0'
       },
       {
         label: t('pool.header.availableLiquidityLabel'),
-        // value: formatCentsToReadableValue({
-        //   value: totalSupplyCents.minus(totalBorrowCents),
-        // }),
-        value: '0'
+        value: formatCentsToReadableValue({
+          value: totalSupplyCents.minus(totalBorrowCents),
+        }),
+        // value: '0'
       },
       {
         label: t('pool.header.assetsLabel'),
-        // value: pool?.assets.length || PLACEHOLDER_KEY,
-        value: '0',
+        value: pool?.assets.length || PLACEHOLDER_KEY,
+        // value: '0',
       },
     ];
   }, [pool, t]);
 
-  // return pool ? (
-   return <>
+  return pool ? (
+    <>
       <CellGroup cells={cells} css={styles.header} />
 
       <Notice
         css={styles.poolWarning}
         variant="warning"
-        // description={t('pool.poolWarning', { poolName: pool.name })}
-        description={t('pool.poolWarning', { poolName: 'LendLand' })}
+        description={t('pool.poolWarning', { poolName: pool.name })}
+      // description={t('pool.poolWarning', { poolName: 'LendLand' })}
       />
 
       <Table pool={pool} isPoolPage />
     </>
-  // ) : (
-  //   <Spinner />
-  // );
+  ) : (
+    <Spinner />
+  );
 };
 
 interface PoolPageProps {
@@ -90,17 +90,17 @@ interface PoolPageProps {
 const PoolPage: React.FC<PoolPageProps> = ({ poolComptrollerAddress }) => {
   const { accountAddress } = useAccountAddress();
 
-  // const { data: getPoolData, isLoading: isGetPoolLoading } = useGetPool({
-  //   accountAddress,
-  //   poolComptrollerAddress,
-  // });
-
+  const { data: getPoolData, isLoading: isGetPoolLoading } = useGetPool({
+    accountAddress,
+    poolComptrollerAddress,
+  });
+  console.log("getPoolData", getPoolData?.pool);
   // Redirect to Dashboard page if pool Comptroller address is incorrect
-  // if (!isGetPoolLoading && !getPoolData?.pool) {
-  //   return <Navigate to={routes.dashboard.path} />;
-  // }
+  if (!isGetPoolLoading && !getPoolData?.pool) {
+    return <Navigate to={routes.dashboard.path} />;
+  }
 
-  return <PoolUi pool={undefined} />;
+  return <PoolUi pool={getPoolData?.pool} />;
 };
 
 export default PoolPage;

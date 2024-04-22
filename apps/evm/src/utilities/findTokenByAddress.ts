@@ -1,7 +1,7 @@
-import type { Token, VToken } from 'types';
+import type { Token, LeToken } from 'types';
 import { areAddressesEqual } from 'utilities';
 
-function findTokenByAddress<TToken extends Token | VToken>({
+function findTokenByAddress<TToken extends Token | LeToken>({
   address,
   tokens,
 }: {

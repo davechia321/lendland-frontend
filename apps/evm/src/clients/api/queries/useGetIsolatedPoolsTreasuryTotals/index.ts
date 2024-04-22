@@ -42,7 +42,7 @@ const useGetIsolatedPoolsTreasuryTotals = (): UseGetIsolatedPoolsTreasuryTotalsO
     accountAddress,
   });
 
-  const vTokenAddresses = useMemo(
+  const leTokenAddresses = useMemo(
     () =>
       (getPoolsData?.pools || [])
         .filter(
@@ -61,7 +61,7 @@ const useGetIsolatedPoolsTreasuryTotals = (): UseGetIsolatedPoolsTreasuryTotalsO
   } = useGetVTokenBalancesAll(
     {
       account: treasuryAddress || '',
-      vTokenAddresses,
+      leTokenAddresses,
     },
     {
       placeholderData: { balances: [] },

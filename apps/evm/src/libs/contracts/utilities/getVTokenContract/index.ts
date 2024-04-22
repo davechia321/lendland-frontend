@@ -1,11 +1,11 @@
 import type { Provider } from '@ethersproject/abstract-provider';
 import type { Signer } from 'ethers';
 
-import { getVBep20Contract, getVBnbContract } from 'libs/contracts/generated/getters';
-import type { VToken } from 'types';
+import { getLeToken20Contract, getVBnbContract } from 'libs/contracts/generated/getters';
+import type { LeToken } from 'types';
 
 export interface GetVTokenContractInput {
-  leToken: VToken;
+  leToken: LeToken;
   signerOrProvider: Signer | Provider;
 }
 
@@ -19,5 +19,5 @@ export const getVTokenContract = ({ leToken, signerOrProvider }: GetVTokenContra
     return getVBnbContract(input);
   }
 
-  return getVBep20Contract(input);
+  return getLeToken20Contract(input);
 };

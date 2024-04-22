@@ -5,7 +5,6 @@ import { abi as JumpRateModelV2Abi } from '@venusprotocol/isolated-pools/artifac
 import { abi as PoolLensAbi } from '@venusprotocol/isolated-pools/artifacts/contracts/Lens/PoolLens.sol/PoolLens.json';
 import { abi as PoolRegistryAbi } from '@venusprotocol/isolated-pools/artifacts/contracts/Pool/PoolRegistry.sol/PoolRegistry.json';
 import { abi as RewardsDistributorAbi } from '@venusprotocol/isolated-pools/artifacts/contracts/Rewards/RewardsDistributor.sol/RewardsDistributor.json';
-import { abi as VBep20Abi } from '@venusprotocol/isolated-pools/artifacts/contracts/VToken.sol/VToken.json';
 import isolatedPoolsBscMainnetDeployments from '@venusprotocol/isolated-pools/deployments/bscmainnet_addresses.json';
 import isolatedPoolsBscTestnetDeployments from '@venusprotocol/isolated-pools/deployments/bsctestnet_addresses.json';
 import isolatedPoolsEthereumDeployments from '@venusprotocol/isolated-pools/deployments/ethereum_addresses.json';
@@ -21,7 +20,7 @@ import venusOracleOpBnbTestnetDeployments from '@venusprotocol/oracle/deployment
 import venusOracleSepoliaDeployments from '@venusprotocol/oracle/deployments/sepolia_addresses.json';
 import { abi as XVSProxyOFTDest } from '@venusprotocol/token-bridge/artifacts/contracts/Bridge/XVSProxyOFTDest.sol/XVSProxyOFTDest.json';
 import { abi as XVSProxyOFTSrc } from '@venusprotocol/token-bridge/artifacts/contracts/Bridge/XVSProxyOFTSrc.sol/XVSProxyOFTSrc.json';
-import { abi as XvsTokenMultichainAbi } from '@venusprotocol/token-bridge/artifacts/contracts/Bridge/token/XVS.sol/XVS.json';
+// import { abi as XvsTokenMultichainAbi } from '@venusprotocol/token-bridge/artifacts/contracts/Bridge/token/LELA.sol/LELA.json';
 import tokenBridgeBscMainnetDeployments from '@venusprotocol/token-bridge/deployments/bscmainnet_addresses.json';
 import tokenBridgeBscTestnetDeployments from '@venusprotocol/token-bridge/deployments/bsctestnet_addresses.json';
 import tokenBridgeEthereumDeployments from '@venusprotocol/token-bridge/deployments/ethereum_addresses.json';
@@ -40,8 +39,8 @@ import { abi as VaiAbi } from '@venusprotocol/venus-protocol/artifacts/contracts
 import { abi as VaiControllerAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/Tokens/VAI/VAIController.sol/VAIController.json';
 import { abi as VrtAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/Tokens/VRT/VRT.sol/VRT.json';
 import { abi as VrtConverterAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/Tokens/VRT/VRTConverter.sol/VRTConverter.json';
-import { abi as XvsAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/Tokens/XVS/XVS.sol/XVS.json';
-import { abi as XvsVestingAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/Tokens/XVS/XVSVesting.sol/XVSVesting.json';
+// import { abi as XvsAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/Tokens/LELA/LELA.sol/LELA.json';
+// import { abi as XvsVestingAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/Tokens/LELA/XVSVesting.sol/XVSVesting.json';
 import { abi as VaiVaultAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/VAIVault/VAIVault.sol/VAIVault.json';
 import { abi as XvsStoreAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/XVSVault/XVSStore.sol/XVSStore.json';
 import { abi as XvsVaultAbi } from '@venusprotocol/venus-protocol/artifacts/contracts/XVSVault/XVSVault.sol/XVSVault.json';
@@ -69,6 +68,7 @@ import  ResilientOracle  from './abis/ResilientOracle.json';
 import PoolLens from "./abis/PoolLens.json";
 import PoolRegistry from "./abis/PoolRegistry.json";
 import SwapRouter from "./abis/swapRouter.json";
+import LeToken20 from './abis/LeTokenImpl.json';
 
 
 export interface UniqueContractConfig {
@@ -161,12 +161,8 @@ export const contracts: ContractConfig[] = [
   },
   {
     name: 'XvsTokenMultichain',
-    abi: XvsTokenMultichainAbi,
+    abi: VaiVaultAbi, //XvsTokenMultichainAbi
     address: {
-      [ChainId.ETHEREUM]: tokenBridgeEthereumDeployments.addresses.XVS,
-      [ChainId.SEPOLIA]: tokenBridgeSepoliaDeployments.addresses.XVS,
-      [ChainId.OPBNB_MAINNET]: tokenBridgeOpBnbMainnetDeployments.addresses.XVS,
-      [ChainId.OPBNB_TESTNET]: tokenBridgeOpBnbTestnetDeployments.addresses.XVS,
     },
   },
   {
@@ -179,6 +175,7 @@ export const contracts: ContractConfig[] = [
       [ChainId.SEPOLIA]: venusProtocolSepoliaDeployments.addresses.XVSVaultProxy,
       [ChainId.OPBNB_MAINNET]: venusProtocolOpBnbMainnetDeployments.addresses.XVSVaultProxy,
       [ChainId.OPBNB_TESTNET]: venusProtocolOpBnbTestnetDeployments.addresses.XVSVaultProxy,
+      [ChainId.BOBA_TESTNET]: venusProtocolOpBnbTestnetDeployments.addresses.XVSVaultProxy,
     },
   },
   {
@@ -205,7 +202,7 @@ export const contracts: ContractConfig[] = [
   },
   {
     name: 'XvsVesting',
-    abi: XvsVestingAbi,
+    abi: GovernorBravoDelegateAbi, //XvsVestingAbi
     address: {
       [ChainId.BSC_TESTNET]: venusProtocolBscTestnetDeployments.addresses.XVSVestingProxy,
       [ChainId.BSC_MAINNET]: venusProtocolBscMainnetDeployments.addresses.XVSVestingProxy,
@@ -237,6 +234,7 @@ export const contracts: ContractConfig[] = [
       [ChainId.SEPOLIA]: '0xd130B43062D875a4B7aF3f8fc036Bc6e9D3E1B3E',
       [ChainId.OPBNB_MAINNET]: '0x3E5f527Adf40B65Fcbb4918e6507ecB89AF7Cdf5',
       [ChainId.OPBNB_TESTNET]: '0x34D4c29902769a0168b9965CbC4147771206328D',
+      [ChainId.BOBA_TESTNET]: '0x44e0E5F472dD5653C92026Ae7Cd8d6C4C8f907C1',
     },
   },
   {
@@ -329,8 +327,8 @@ export const contracts: ContractConfig[] = [
     abi: RewardsDistributorAbi,
   },
   {
-    name: 'VBep20',
-    abi: VBep20Abi,
+    name: 'LeToken20',
+    abi: LeToken20.abi,
   },
   {
     name: 'VBnb',
@@ -342,7 +340,7 @@ export const contracts: ContractConfig[] = [
   },
   {
     name: 'Xvs',
-    abi: XvsAbi,
+    abi: Bep20Abi,//XvsAbi
   },
   {
     name: 'Vai',

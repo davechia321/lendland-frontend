@@ -4,7 +4,7 @@ import type { getIsolatedPoolParticipantsCount } from 'clients/subgraph';
 import { COMPOUND_DECIMALS } from 'constants/compoundMantissa';
 import type { PoolLens } from 'libs/contracts';
 import { logError } from 'libs/errors';
-import type { Asset, Pool, PrimeApy, Token, VToken } from 'types';
+import type { Asset, Pool, PrimeApy, Token, LeToken } from 'types';
 import addUserPropsToPool from 'utilities/addUserPropsToPool';
 import areAddressesEqual from 'utilities/areAddressesEqual';
 import areTokensEqual from 'utilities/areTokensEqual';
@@ -30,7 +30,7 @@ export interface FormatToPoolsInput {
   primeApyMap: Map<string, PrimeApy>;
   userCollateralizedVTokenAddresses: string[];
   poolParticipantsCountResult?: Awaited<ReturnType<typeof getIsolatedPoolParticipantsCount>>;
-  userVTokenBalancesAll?: Awaited<ReturnType<PoolLens['callStatic']['vTokenBalancesAll']>>;
+  userVTokenBalancesAll?: Awaited<ReturnType<PoolLens['callStatic']['leTokenBalancesAll']>>;
   userTokenBalancesAll?: GetTokenBalancesOutput;
 }
 
@@ -52,15 +52,15 @@ const formatToPools = ({
       areAddressesEqual(pool.id, poolResult.comptroller),
     );
 
-    const assets = poolResult.leTokens.reduce<Asset[]>((acc, vTokenMetaData) => {
+    const assets = poolResult.leTokens.reduce<Asset[]>((acc, leTokenMetaData) => {
       // Retrieve underlying token record
       const underlyingToken = findTokenByAddress({
         tokens,
-        address: vTokenMetaData.underlyingAssetAddress,
+        address: leTokenMetaData.underlyingAssetAddress,
       });
 
       if (!underlyingToken) {
-        logError(`Record missing for underlying token: ${vTokenMetaData.underlyingAssetAddress}`);
+        logError(`Record missing for underlying token: ${leTokenMetaData.underlyingAssetAddress}`);
         return acc;
       }
 
@@ -71,10 +71,10 @@ const formatToPools = ({
       }
 
       // Shape leToken
-      const leToken: VToken = {
-        address: vTokenMetaData.leToken,
+      const leToken: LeToken = {
+        address: leTokenMetaData.leToken,
         decimals: 8,
-        symbol: `v${underlyingToken.symbol}`,
+        symbol: `le${underlyingToken.symbol}`,
         underlyingToken,
       };
 
@@ -90,25 +90,25 @@ const formatToPools = ({
       const borrowerCount = +(subgraphPoolMarket?.borrowerCount || 0);
 
       const borrowCapTokens = convertMantissaToTokens({
-        value: new BigNumber(vTokenMetaData.borrowCaps.toString()),
+        value: new BigNumber(leTokenMetaData.borrowCaps.toString()),
         token: leToken.underlyingToken,
       });
 
       const supplyCapTokens = convertMantissaToTokens({
-        value: new BigNumber(vTokenMetaData.supplyCaps.toString()),
+        value: new BigNumber(leTokenMetaData.supplyCaps.toString()),
         token: leToken.underlyingToken,
       });
 
       const reserveFactor = convertFactorFromSmartContract({
-        factor: new BigNumber(vTokenMetaData.reserveFactorMantissa.toString()),
+        factor: new BigNumber(leTokenMetaData.reserveFactorMantissa.toString()),
       });
 
       const collateralFactor = convertFactorFromSmartContract({
-        factor: new BigNumber(vTokenMetaData.collateralFactorMantissa.toString()),
+        factor: new BigNumber(leTokenMetaData.collateralFactorMantissa.toString()),
       });
 
       const cashTokens = convertMantissaToTokens({
-        value: new BigNumber(vTokenMetaData.totalCash.toString()),
+        value: new BigNumber(leTokenMetaData.totalCash.toString()),
         token: leToken.underlyingToken,
       });
 
@@ -116,18 +116,18 @@ const formatToPools = ({
       const liquidityCents = cashTokens.multipliedBy(tokenPriceCents);
 
       const reserveTokens = convertMantissaToTokens({
-        value: new BigNumber(vTokenMetaData.totalReserves.toString()),
+        value: new BigNumber(leTokenMetaData.totalReserves.toString()),
         token: leToken.underlyingToken,
       });
 
       const exchangeRateVTokens = new BigNumber(1).div(
-        new BigNumber(vTokenMetaData.exchangeRateCurrent.toString()).div(
+        new BigNumber(leTokenMetaData.exchangeRateCurrent.toString()).div(
           10 ** (COMPOUND_DECIMALS + leToken.underlyingToken.decimals - leToken.decimals),
         ),
       );
 
       const supplyDailyPercentageRate = multiplyMantissaDaily({
-        mantissa: new BigNumber(vTokenMetaData.supplyRatePerBlock.toString()),
+        mantissa: new BigNumber(leTokenMetaData.supplyRatePerBlock.toString()),
         blocksPerDay,
       });
 
@@ -136,7 +136,7 @@ const formatToPools = ({
       });
 
       const borrowDailyPercentageRate = multiplyMantissaDaily({
-        mantissa: new BigNumber(vTokenMetaData.borrowRatePerBlock.toString()),
+        mantissa: new BigNumber(leTokenMetaData.borrowRatePerBlock.toString()),
         blocksPerDay,
       });
 
@@ -148,14 +148,14 @@ const formatToPools = ({
       const borrowPercentageRatePerBlock = borrowDailyPercentageRate.dividedBy(blocksPerDay);
 
       const supplyBalanceVTokens = convertMantissaToTokens({
-        value: new BigNumber(vTokenMetaData.totalSupply.toString()),
+        value: new BigNumber(leTokenMetaData.totalSupply.toString()),
         token: leToken,
       });
       const supplyBalanceTokens = supplyBalanceVTokens.div(exchangeRateVTokens);
       const supplyBalanceCents = supplyBalanceTokens.multipliedBy(tokenPriceCents);
 
       const borrowBalanceTokens = convertMantissaToTokens({
-        value: new BigNumber(vTokenMetaData.totalBorrows.toString()),
+        value: new BigNumber(leTokenMetaData.totalBorrows.toString()),
         token: leToken.underlyingToken,
       });
 

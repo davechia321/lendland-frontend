@@ -15,4 +15,6 @@ export const pancakeSwapTokens: TokenMapping = {
   [ChainId.OPBNB_TESTNET]: opBnbTestnetTokens,
   [ChainId.ETHEREUM]: ethereumTokens,
   [ChainId.SEPOLIA]: sepoliaTokens,
+  [ChainId.BOBA]: sepoliaTokens,
+  [ChainId.BOBA_TESTNET]: sepoliaTokens,
 };

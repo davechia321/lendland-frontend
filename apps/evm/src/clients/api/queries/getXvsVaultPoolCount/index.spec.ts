@@ -7,7 +7,7 @@ import type { XvsVault } from 'libs/contracts';
 import getXvsVaultPoolCount from '.';
 
 describe('api/queries/getXvsVaultPoolCount', () => {
-  test('returns the XVS vault pool length on success', async () => {
+  test('returns the LELA vault pool length on success', async () => {
     const fakeOutput = BN.from('10');
 
     const poolLengthMock = vi.fn(async () => fakeOutput);

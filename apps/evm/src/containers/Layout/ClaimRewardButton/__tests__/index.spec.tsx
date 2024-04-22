@@ -91,7 +91,7 @@ describe('ClaimRewardButton', () => {
     );
   });
 
-  it('displays warning message and removes checkbox of XVS vesting vault group when it is disabled', async () => {
+  it('displays warning message and removes checkbox of LELA vesting vault group when it is disabled', async () => {
     (getPendingRewards as Vi.Mock).mockImplementation(() => ({
       pendingRewardGroups: fakePendingRewardGroups.map(fakePendingRewardGroup => {
         if (fakePendingRewardGroup.type !== 'xvsVestingVault') {

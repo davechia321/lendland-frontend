@@ -10,7 +10,7 @@ exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on th
 
 exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /core-pool 1`] = `"Core pool"`;
 
-exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /core-pool/market/0x6d6F697e34145Bb95c54E77482d97cc261Dc237E 1`] = `"Core pool/XVS"`;
+exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /core-pool/market/0x6d6F697e34145Bb95c54E77482d97cc261Dc237E 1`] = `"Core pool/LELA"`;
 
 exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /governance 1`] = `"Governance"`;
 
@@ -28,7 +28,7 @@ exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on th
 
 exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /isolated-pools/pool/0x3d759121234cd36F8124C21aFe1c6852d2bEd848 1`] = `"Isolated pools/Venus"`;
 
-exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /isolated-pools/pool/0x3d759121234cd36F8124C21aFe1c6852d2bEd848/market/0x6d6F697e34145Bb95c54E77482d97cc261Dc237E 1`] = `"Isolated pools/Venus/XVS"`;
+exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /isolated-pools/pool/0x3d759121234cd36F8124C21aFe1c6852d2bEd848/market/0x6d6F697e34145Bb95c54E77482d97cc261Dc237E 1`] = `"Isolated pools/Venus/LELA"`;
 
 exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /prime-calculator 1`] = `"Dashboard/Prime calculator"`;
 
@@ -40,4 +40,4 @@ exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on th
 
 exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /vaults/prime-calculator 1`] = `"Vaults/Prime calculator"`;
 
-exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /lela 1`] = `"XVS"`;
+exports[`component/Layout/Header/Breadcrumbs > outputs the right DOM based on the current path: /lela 1`] = `"LELA"`;

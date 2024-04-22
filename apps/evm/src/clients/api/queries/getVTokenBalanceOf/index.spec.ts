@@ -3,7 +3,7 @@ import { BigNumber as BN } from 'ethers';
 
 import fakeAddress from '__mocks__/models/address';
 
-import type { VBep20 } from 'libs/contracts';
+import type { LeToken20 } from 'libs/contracts';
 
 import getVTokenBalance from '.';
 
@@ -15,7 +15,7 @@ describe('api/queries/getVTokenBalance', () => {
 
     const fakeContract = {
       balanceOf: getBalanceOfMock,
-    } as unknown as VBep20;
+    } as unknown as LeToken20;
 
     const response = await getVTokenBalance({
       vTokenContract: fakeContract,

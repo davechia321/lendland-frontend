@@ -2,10 +2,10 @@ import { useMemo } from 'react';
 
 import { getVTokenContract } from 'libs/contracts/utilities/getVTokenContract';
 import { useProvider, useSigner } from 'libs/wallet';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 
 export interface UseGetVTokenContractInput {
-  leToken: VToken;
+  leToken: LeToken;
   passSigner?: boolean;
 }
 

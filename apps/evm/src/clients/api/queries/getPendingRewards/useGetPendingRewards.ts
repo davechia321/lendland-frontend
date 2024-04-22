@@ -83,7 +83,7 @@ const useGetPendingRewards = (input: TrimmedGetPendingRewardsInput, options?: Op
     [getPoolsData?.pools],
   );
 
-  // Get XVS vesting vault pool count
+  // Get LELA vesting vault pool count
   const { data: getXvsVaultPoolCountData, isLoading: isGetXvsVaultPoolCountLoading } =
     useGetXvsVaultPoolCount({
       enabled: options?.enabled,

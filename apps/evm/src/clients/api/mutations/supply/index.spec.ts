@@ -5,7 +5,7 @@ import fakeContractTransaction from '__mocks__/models/contractTransaction';
 import fakeSigner from '__mocks__/models/signer';
 import { vBnb, vXvs } from '__mocks__/models/leTokens';
 
-import { type VBep20, type VBnb, getVTokenContract } from 'libs/contracts';
+import { type LeToken20, type VBnb, getVTokenContract } from 'libs/contracts';
 
 import supply from '.';
 
@@ -20,7 +20,7 @@ describe('supply', () => {
 
       const fakeVTokenContract = {
         mint: mintMock,
-      } as unknown as VBep20;
+      } as unknown as LeToken20;
 
       (getVTokenContract as Vi.Mock).mockImplementationOnce(() => fakeVTokenContract);
 

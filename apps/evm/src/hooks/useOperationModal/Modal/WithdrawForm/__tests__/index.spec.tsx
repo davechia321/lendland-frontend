@@ -81,7 +81,7 @@ describe('WithdrawForm', () => {
       },
     );
 
-    await waitFor(() => getByText('19.80 XVS'));
+    await waitFor(() => getByText('19.80 LELA'));
   });
 
   it('redeem is called when full amount is withdrawn', async () => {

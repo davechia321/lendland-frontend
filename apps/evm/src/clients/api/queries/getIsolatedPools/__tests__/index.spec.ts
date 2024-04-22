@@ -38,8 +38,8 @@ const fakePoolRegistryContractAddress = '0x4301F2213c0eeD49a7E28Ae4c3e91722919B8
 const fakePoolLensContract = {
   getAllPools: async () => fakePoolLensResponses.getAllPools,
   callStatic: {
-    vTokenBalancesAll: async (vTokenAddresses: string[]) =>
-      vTokenAddresses.map(vTokenAddress => ({
+    leTokenBalancesAll: async (leTokenAddresses: string[]) =>
+      leTokenAddresses.map(vTokenAddress => ({
         leToken: vTokenAddress,
         balanceOf: BN.from('1000000000000000000'),
         balanceOfUnderlying: BN.from('2000000000000000000'),
@@ -199,8 +199,8 @@ describe('api/queries/getIsolatedPools', () => {
         ...fakePoolLensResponses.getAllPools.slice(1),
       ],
       callStatic: {
-        vTokenBalancesAll: async (vTokenAddresses: string[]) =>
-          vTokenAddresses.map(vTokenAddress => ({
+        leTokenBalancesAll: async (leTokenAddresses: string[]) =>
+          leTokenAddresses.map(vTokenAddress => ({
             leToken: vTokenAddress,
             balanceOf: BN.from('1000000000000000000'),
             balanceOfUnderlying: BN.from('2000000000000000000'),

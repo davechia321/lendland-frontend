@@ -5,7 +5,7 @@ import { useGetVTokens } from 'clients/api';
 import { useGetTokens } from 'libs/tokens';
 import { useChainId } from 'libs/wallet';
 import type { FormValues } from 'pages/Governance/ProposalList/CreateProposalModal/proposalSchema';
-import type { ChainId, ProposalAction, Token, VToken } from 'types';
+import type { ChainId, ProposalAction, Token, LeToken } from 'types';
 import { generateChainExplorerUrl } from 'utilities';
 
 import formatSignature from './formatSignature';
@@ -14,7 +14,7 @@ import { useStyles } from './styles';
 
 interface ReadableActionSignatureUiProps {
   action: FormValues['actions'][number] | ProposalAction;
-  leTokens: VToken[];
+  leTokens: LeToken[];
   tokens: Token[];
   chainId: ChainId;
   className?: string;

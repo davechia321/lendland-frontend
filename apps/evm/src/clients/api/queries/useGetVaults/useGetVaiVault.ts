@@ -22,7 +22,7 @@ const useGetVaiVault = ({ accountAddress }: { accountAddress?: string }): UseGet
   const vaiVaultContractAddress = useGetVaiVaultContractAddress();
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const vai = useGetToken({

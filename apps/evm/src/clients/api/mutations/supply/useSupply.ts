@@ -4,14 +4,14 @@ import FunctionKey from 'constants/functionKey';
 import { type UseSendTransactionOptions, useSendTransaction } from 'hooks/useSendTransaction';
 import { useAnalytics } from 'libs/analytics';
 import { useAccountAddress, useChainId, useSigner } from 'libs/wallet';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 import { callOrThrow, convertMantissaToTokens } from 'utilities';
 
 type TrimmedSupplyInput = Omit<SupplyInput, 'leToken' | 'signer'>;
 type Options = UseSendTransactionOptions<TrimmedSupplyInput>;
 
 const useSupply = (
-  { leToken, poolName }: { leToken: VToken; poolName: string },
+  { leToken, poolName }: { leToken: LeToken; poolName: string },
   options?: Options,
 ) => {
   const { chainId } = useChainId();

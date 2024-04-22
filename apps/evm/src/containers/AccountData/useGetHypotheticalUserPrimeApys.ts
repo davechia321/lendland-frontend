@@ -24,7 +24,7 @@ export const useGetHypotheticalUserPrimeApys = ({
 }: UseGetHypotheticalUserPrimeApysInput) => {
   const { accountAddress } = useAccountAddress();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { data: getPrimeStatusData } = useGetPrimeStatus(

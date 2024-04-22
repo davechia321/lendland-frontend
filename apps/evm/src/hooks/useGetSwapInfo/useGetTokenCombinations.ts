@@ -15,7 +15,7 @@ export interface UseGetTokenCombinationsInput {
 
 // List tokens to check trades against
 const baseTradeTokenSymbols = new Map([
-  [ChainId.BSC_MAINNET, ['BUSD', 'ETH', 'XVS', 'WBNB']],
+  [ChainId.BSC_MAINNET, ['BUSD', 'ETH', 'LELA', 'WBNB']],
   [ChainId.BSC_TESTNET, ['WBNB', 'CAKE', 'BUSD', 'USDT', 'BTCB', 'ETH', 'USDC']],
 ]);
 

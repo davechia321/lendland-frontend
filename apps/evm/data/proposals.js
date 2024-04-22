@@ -110,9 +110,9 @@ export const proposalsData = [
     description: {
       version: "v2",
       title:
-        "VIP-Gateway Update VToken and comptroller implementation in IL and Core Pool and introduces the NativeTokenGateway contract",
+        "VIP-Gateway Update LeToken and comptroller implementation in IL and Core Pool and introduces the NativeTokenGateway contract",
       description:
-        "\n    This VIP does the following:\n    1. Updates the implementation of all VTokens and Comptroller market facet in Core Pool\n    2. Updates the implementation of VTokens and Comptrollers in IL\n    3. Accepts the ownership of the NativeTokenGateway contract\n    4. Gives call permissions to Timelocks for seizeVenus function\n    5. Sets XVS and vXVS address in unitroller",
+        "\n    This VIP does the following:\n    1. Updates the implementation of all VTokens and Comptroller market facet in Core Pool\n    2. Updates the implementation of VTokens and Comptrollers in IL\n    3. Accepts the ownership of the NativeTokenGateway contract\n    4. Gives call permissions to Timelocks for seizeVenus function\n    5. Sets LELA and vXVS address in unitroller",
       forDescription:
         "I agree that Venus Protocol should proceed with this proposal",
       againstDescription:

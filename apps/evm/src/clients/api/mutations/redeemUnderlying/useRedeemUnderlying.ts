@@ -7,7 +7,7 @@ import { type UseSendTransactionOptions, useSendTransaction } from 'hooks/useSen
 import { useAnalytics } from 'libs/analytics';
 import { useGetVTokenContract } from 'libs/contracts';
 import { useChainId } from 'libs/wallet';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 import { callOrThrow, convertMantissaToTokens } from 'utilities';
 
 type TrimmedRedeemUnderlyingInput = Omit<
@@ -17,7 +17,7 @@ type TrimmedRedeemUnderlyingInput = Omit<
 type Options = UseSendTransactionOptions<TrimmedRedeemUnderlyingInput>;
 
 const useRedeemUnderlying = (
-  { leToken, poolName }: { leToken: VToken; poolName: string },
+  { leToken, poolName }: { leToken: LeToken; poolName: string },
   options?: Options,
 ) => {
   const { chainId } = useChainId();

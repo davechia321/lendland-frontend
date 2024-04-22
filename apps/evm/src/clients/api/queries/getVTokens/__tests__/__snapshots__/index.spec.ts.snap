@@ -133,7 +133,7 @@ exports[`api/queries/getVTokens > returns the leTokens on success 1`] = `
         "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
         "asset": "/src/libs/tokens/img/lela.svg",
         "decimals": 18,
-        "symbol": "XVS",
+        "symbol": "LELA",
       },
     },
     {

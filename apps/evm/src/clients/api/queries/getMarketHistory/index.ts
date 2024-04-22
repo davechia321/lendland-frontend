@@ -1,5 +1,5 @@
 import { VError } from 'libs/errors';
-import type { MarketSnapshot, VToken } from 'types';
+import type { MarketSnapshot, LeToken } from 'types';
 import { restService } from 'utilities';
 
 const ENTRIES_PER_HOUR = 2;
@@ -19,7 +19,7 @@ export interface GetMarketHistoryResponse {
 }
 
 export interface GetMarketHistoryInput {
-  leToken: VToken;
+  leToken: LeToken;
   type?: MarketHistoryType;
 }
 

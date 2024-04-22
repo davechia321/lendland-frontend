@@ -27,7 +27,7 @@ const VAI_PRICE_CENTS = new BigNumber(100);
 export const AccountUi: React.FC<AccountUiProps> = ({ isFetching, vaults, pools }) => {
   const styles = useStyles();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   // Filter out vaults user has not staked in

@@ -15,6 +15,8 @@ const disabledTokenActions: DisabledTokenActionMapping = {
   [ChainId.OPBNB_TESTNET]: opBnbTestnetDisabledTokenActions,
   [ChainId.ETHEREUM]: ethereumDisabledTokenActions,
   [ChainId.SEPOLIA]: sepoliaDisabledTokenActions,
+  [ChainId.BOBA]: sepoliaDisabledTokenActions,
+  [ChainId.BOBA_TESTNET]: sepoliaDisabledTokenActions,
 };
 
 export default disabledTokenActions;

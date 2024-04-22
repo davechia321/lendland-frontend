@@ -22,7 +22,7 @@ const getPendingRewards = async ({
   xvsVaultContract,
   primeContract,
 }: GetPendingRewardsInput): Promise<GetPendingRewardsOutput> => {
-  const xvsTokenAddress = tokens.find(token => token.symbol === 'XVS')?.address;
+  const xvsTokenAddress = tokens.find(token => token.symbol === 'LELA')?.address;
 
   if (!xvsTokenAddress) {
     throw new VError({

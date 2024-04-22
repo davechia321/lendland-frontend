@@ -2,7 +2,7 @@ import type { PoolLens } from 'libs/contracts';
 
 export interface GetVTokenBalancesAllInput {
   account: string;
-  vTokenAddresses: string[];
+  leTokenAddresses: string[];
   poolLensContract: PoolLens;
 }
 
@@ -21,11 +21,11 @@ export type GetVTokenBalancesAllOutput = {
 
 const getVTokenBalancesAll = async ({
   poolLensContract,
-  vTokenAddresses,
+  leTokenAddresses,
   account,
 }: GetVTokenBalancesAllInput): Promise<GetVTokenBalancesAllOutput> => {
-  const results = await poolLensContract.callStatic.vTokenBalancesAll(
-    vTokenAddresses,
+  const results = await poolLensContract.callStatic.leTokenBalancesAll(
+    leTokenAddresses,
     account?.toLowerCase(),
   );
 

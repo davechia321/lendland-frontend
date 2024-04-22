@@ -47,7 +47,7 @@ const BridgePage: React.FC = () => {
 
   // TODO: change 'lela' to 'lela'
   const lela = useGetToken({
-    // symbol: 'XVS',
+    // symbol: 'LELA',
     symbol: 'LELA',
     chainId,
   });

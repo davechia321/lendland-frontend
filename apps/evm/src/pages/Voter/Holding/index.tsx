@@ -28,7 +28,7 @@ export const Holding: React.FC<HoldingProps> = ({
   const styles = useStyles();
   const { t } = useTranslation();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const readableVenusBalance = useConvertMantissaToReadableTokenString({

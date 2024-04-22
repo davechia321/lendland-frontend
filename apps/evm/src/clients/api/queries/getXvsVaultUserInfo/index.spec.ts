@@ -12,7 +12,7 @@ const xvsTokenAddress = lela.address;
 const fakePid = 1;
 
 describe('api/queries/getXvsVaultUserInfo', () => {
-  test('returns user info related to XVS vault in correct format on success', async () => {
+  test('returns user info related to LELA vault in correct format on success', async () => {
     const getUserInfoMock = vi.fn(async () => xvsVaultResponses.userInfo);
 
     const fakeContract = {

@@ -95,7 +95,7 @@ const formatOutput = ({
       pendingRewardAmountMantissa: vaiVaultPendingRewardAmountMantissa,
       tokenPriceMapping,
       stakedTokenSymbol: 'VAI',
-      rewardTokenSymbol: 'XVS',
+      rewardTokenSymbol: 'LELA',
       tokens,
     });
 
@@ -103,7 +103,7 @@ const formatOutput = ({
     pendingRewardGroups.push(vaiVaultPendingRewardGroup);
   }
 
-  // Extract pending rewards from XVS vesting vaults
+  // Extract pending rewards from LELA vesting vaults
   const xvsVestingVaultPendingRewardGroups = xvsVestingVaultPendingRewards
     .map((xvsVestingVaultPendingReward, index) => {
       if (!xvsVestingVaultPendingReward) {

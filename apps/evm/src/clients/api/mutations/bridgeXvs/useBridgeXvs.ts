@@ -17,7 +17,7 @@ type Options = UseSendTransactionOptions<TrimmedBridgeXvsInput>;
 const useBridgeXvs = (options?: Options) => {
   const { chainId } = useChainId();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
   const xvsVaultContract = useGetXvsVaultContract({ chainId, passSigner: true });
   const tokenBridgeContractSrc = useGetXVSProxyOFTSrcContract({ chainId, passSigner: true });

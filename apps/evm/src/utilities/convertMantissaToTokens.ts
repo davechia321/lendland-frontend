@@ -1,12 +1,12 @@
 import type BigNumber from 'bignumber.js';
 
-import type { Token, VToken } from 'types';
+import type { Token, LeToken } from 'types';
 
 import { formatTokensToReadableValue } from './formatTokensToReadableValue';
 
 export interface ConvertMantissaToTokensInput<T extends boolean | undefined = false> {
   value: BigNumber;
-  token?: Token | VToken;
+  token?: Token | LeToken;
   returnInReadableFormat?: T;
   addSymbol?: boolean;
 }

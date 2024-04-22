@@ -14,14 +14,14 @@ export type AnalyticEventName =
   | 'Tokens repaid'
   | 'Tokens swapped and repaid'
   | 'Tokens swapped'
-  | 'Tokens staked in XVS vault'
-  | 'Token withdrawal requested from XVS vault'
-  | 'Token withdrawals executed from XVS vault'
+  | 'Tokens staked in LELA vault'
+  | 'Token withdrawal requested from LELA vault'
+  | 'Token withdrawals executed from LELA vault'
   | 'Tokens staked in VAI vault'
   | 'Tokens withdrawn from VAI vault'
   | 'Pool reward claimed'
   | 'VAI vault reward claimed'
-  | 'XVS vesting vault reward claimed'
+  | 'LELA vesting vault reward claimed'
   | 'Vote cast';
 
 export type AnalyticEventProps<TEventName extends AnalyticEventName> =
@@ -95,19 +95,19 @@ export type AnalyticEventProps<TEventName extends AnalyticEventName> =
                         exchangeRate: number;
                         routePath: string[];
                       }
-                    : TEventName extends 'Tokens staked in XVS vault'
+                    : TEventName extends 'Tokens staked in LELA vault'
                       ? {
                           poolIndex: number;
                           rewardTokenSymbol: string;
                           tokenAmountTokens: number;
                         }
-                      : TEventName extends 'Token withdrawal requested from XVS vault'
+                      : TEventName extends 'Token withdrawal requested from LELA vault'
                         ? {
                             poolIndex: number;
                             rewardTokenSymbol: string;
                             tokenAmountTokens: number;
                           }
-                        : TEventName extends 'Token withdrawals executed from XVS vault'
+                        : TEventName extends 'Token withdrawals executed from LELA vault'
                           ? {
                               poolIndex: number;
                               rewardTokenSymbol: string;
@@ -125,7 +125,7 @@ export type AnalyticEventProps<TEventName extends AnalyticEventName> =
                                     comptrollerAddress: string;
                                     vTokenAddressesWithPendingReward: string[];
                                   }
-                                : TEventName extends 'XVS vesting vault reward claimed'
+                                : TEventName extends 'LELA vesting vault reward claimed'
                                   ? {
                                       poolIndex: number;
                                       rewardTokenSymbol: string;

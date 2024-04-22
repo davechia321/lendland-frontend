@@ -32,7 +32,7 @@ const useStakeInXvsVault = (
     onConfirmed: async ({ input }) => {
       const { poolIndex, amountMantissa } = input;
 
-      captureAnalyticEvent('Tokens staked in XVS vault', {
+      captureAnalyticEvent('Tokens staked in LELA vault', {
         poolIndex,
         rewardTokenSymbol: rewardToken.symbol,
         tokenAmountTokens: convertMantissaToTokens({

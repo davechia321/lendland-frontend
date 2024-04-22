@@ -41,7 +41,7 @@ const useExtractData = ({ pools, vaults, xvsPriceCents, vaiPriceCents }: UseExtr
         const vaultStakeCents = convertMantissaToTokens({
           value: new BigNumber(vault.userStakedMantissa || 0),
           token: vault.stakedToken,
-        }).multipliedBy(vault.stakedToken.symbol === 'XVS' ? xvsPriceCents : vaiPriceCents);
+        }).multipliedBy(vault.stakedToken.symbol === 'LELA' ? xvsPriceCents : vaiPriceCents);
 
         return {
           totalVaultStakeCents: accTotalVaultStakeCents.totalVaultStakeCents.plus(vaultStakeCents),

@@ -110,7 +110,7 @@ const RequestWithdrawal: React.FC<RequestWithdrawalProps> = ({
   const { accountAddress } = useAccountAddress();
   const { t } = useTranslation();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const {

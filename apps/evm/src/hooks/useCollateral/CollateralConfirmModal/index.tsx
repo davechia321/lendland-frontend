@@ -26,7 +26,7 @@ export const CollateralConfirmModal: React.FC<ConfirmCollateralModalProps> = ({
   return (
     <Modal className="venus-modal" isOpen={!!asset} handleClose={handleClose} title={title}>
       <section css={styles.collateralModalContainer}>
-        <LogoWithText className="logo" />
+        {/* <LogoWithText className="logo" /> */}
 
         <Icon className="voting-spinner" name="loading" size="28px" css={styles.loadingIcon} />
 

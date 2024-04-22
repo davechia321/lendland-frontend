@@ -20,7 +20,7 @@ const MarketInfo: React.FC<MarketInfoProps> = ({ stats, testId }) => {
       <ul css={styles.itemList}>
         {stats.map(stat => (
           <li css={styles.item} key={`market-info-stat-${stat.label}`}>
-            <LabeledInlineContent label={stat.label.replace("XVS", "LELA")}>
+            <LabeledInlineContent label={stat.label.replace("LELA", "LELA")}>
               {/* <span css={styles.value}>{stat.value}</span> */}
               <span css={styles.value}>{stat.value}</span>
             </LabeledInlineContent>

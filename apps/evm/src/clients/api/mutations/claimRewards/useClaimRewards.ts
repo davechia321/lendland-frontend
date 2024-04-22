@@ -67,7 +67,7 @@ const useClaimRewards = (options?: Options) => {
         } else if (claim.contract === 'vaiVault') {
           captureAnalyticEvent('VAI vault reward claimed', undefined);
         } else if (claim.contract === 'xvsVestingVault') {
-          captureAnalyticEvent('XVS vesting vault reward claimed', {
+          captureAnalyticEvent('LELA vesting vault reward claimed', {
             poolIndex: claim.poolIndex,
             rewardTokenSymbol: claim.rewardToken.symbol,
           });

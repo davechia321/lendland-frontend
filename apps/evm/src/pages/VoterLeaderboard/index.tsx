@@ -51,7 +51,7 @@ const VoterLeaderboard: React.FC = () => {
   const { data: vestingVaults } = useGetVestingVaults({ accountAddress: '' });
 
   const totalStakedXvs = vestingVaults
-    .filter(v => v.stakedToken.symbol === 'XVS')
+    .filter(v => v.stakedToken.symbol === 'LELA')
     .reduce((acc, v) => acc.plus(v.totalStakedMantissa), new BigNumber(0));
 
   const {

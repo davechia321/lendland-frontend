@@ -27,7 +27,7 @@ export const Apy: React.FC<ApyProps> = ({ asset, column }) => {
       : "borrow";
 
   const lela = useGetToken({
-    symbol: "XVS",
+    symbol: "LELA",
   });
   const combinedDistributionApys = useMemo(
     () => getCombinedDistributionApys({ asset }),
@@ -54,14 +54,14 @@ export const Apy: React.FC<ApyProps> = ({ asset, column }) => {
     return result;
   }, [asset.borrowDistributions, asset.supplyDistributions, type]);
 
-  const apyPercentage = BigNumber(0)
-    // type === "borrow"
-    //   ? asset.borrowApyPercentage.minus(
-    //       combinedDistributionApys.totalBorrowApyPercentage
-    //     )
-    //   : asset.supplyApyPercentage.plus(
-    //       combinedDistributionApys.totalSupplyApyPercentage
-    //     );
+  const apyPercentage =
+    type === "borrow"
+      ? asset.borrowApyPercentage.minus(
+        combinedDistributionApys.totalBorrowApyPercentage
+      )
+      : asset.supplyApyPercentage.plus(
+        combinedDistributionApys.totalSupplyApyPercentage
+      );
 
   const readableApy = useFormatPercentageToReadableValue({
     value: apyPercentage,
@@ -90,18 +90,18 @@ export const Apy: React.FC<ApyProps> = ({ asset, column }) => {
   }
 
   // Display hypothetical Prime boost
-  // if (primeSimulationDistribution?.apyPercentage.isGreaterThan(0)) {
-  //   return (
-  //     <ApyWithPrimeSimulationBoost
-  //       type={type}
-  //       tokenAddress={asset.leToken.underlyingToken.address}
-  //       apyPercentage={apyPercentage}
-  //       readableLtv={readableLtv}
-  //       primeSimulationDistribution={primeSimulationDistribution}
-  //       lela={lela!}
-  //     />
-  //   );
-  // }
+  if (primeSimulationDistribution?.apyPercentage.isGreaterThan(0)) {
+    return (
+      <ApyWithPrimeSimulationBoost
+        type={type}
+        tokenAddress={asset.leToken.underlyingToken.address}
+        apyPercentage={apyPercentage}
+        readableLtv={readableLtv}
+        primeSimulationDistribution={primeSimulationDistribution}
+        lela={lela!}
+      />
+    );
+  }
 
   // No Prime boost or Prime boost simulation to display
 
@@ -111,6 +111,6 @@ export const Apy: React.FC<ApyProps> = ({ asset, column }) => {
   }
 
   // Display borrow APY
-  // return readableApy;
-  return '0%';
+  return readableApy;
+  // return '0%';
 };

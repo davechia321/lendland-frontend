@@ -5,7 +5,7 @@ import fakeContractTransaction from '__mocks__/models/contractTransaction';
 import fakeSigner, { signerAddress as fakeSignerAddress } from '__mocks__/models/signer';
 import { vBnb, vXvs } from '__mocks__/models/leTokens';
 
-import { type Maximillion, type VBep20, type VBnb, getVTokenContract } from 'libs/contracts';
+import { type Maximillion, type LeToken20, type VBnb, getVTokenContract } from 'libs/contracts';
 
 import repay, { REPAYMENT_BNB_BUFFER_PERCENTAGE } from '.';
 
@@ -20,7 +20,7 @@ describe('repay', () => {
 
       const fakeVTokenContract = {
         repayBorrow: repayBorrowMock,
-      } as unknown as VBep20;
+      } as unknown as LeToken20;
 
       (getVTokenContract as Vi.Mock).mockImplementationOnce(() => fakeVTokenContract);
 

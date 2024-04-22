@@ -17,7 +17,7 @@ export type { Prime } from "./Prime";
 export type { ResilientOracle } from "./ResilientOracle";
 export type { RewardsDistributor } from "./RewardsDistributor";
 export type { SwapRouter } from "./SwapRouter";
-export type { VBep20 } from "./VBep20";
+export type { LeToken20 } from "./LeToken20";
 export type { VBnb } from "./VBnb";
 export type { VTreasury } from "./VTreasury";
 export type { VTreasuryV8 } from "./VTreasuryV8";

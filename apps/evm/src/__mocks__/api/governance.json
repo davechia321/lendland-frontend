@@ -46,10 +46,10 @@
       {
         "address": "0x151b1e2635a717bcdc836ecd6fbb62b674fe3e1d",
         "symbol": "vXVS",
-        "name": "Venus XVS",
+        "name": "Venus LELA",
         "underlyingAddress": "0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
         "underlyingName": "Venus",
-        "underlyingSymbol": "XVS",
+        "underlyingSymbol": "LELA",
         "underlyingDecimal": 18,
         "venusSpeeds": "0",
         "borrowerDailyVenus": "0",

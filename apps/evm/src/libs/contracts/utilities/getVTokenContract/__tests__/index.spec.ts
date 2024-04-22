@@ -2,7 +2,7 @@ import type { Signer } from 'ethers';
 
 import { vBnb, vBusd } from '__mocks__/models/leTokens';
 
-import { getVBep20Contract, getVBnbContract } from 'libs/contracts/generated/getters';
+import { getLeToken20Contract, getVBnbContract } from 'libs/contracts/generated/getters';
 
 import { getVTokenContract } from '..';
 
@@ -25,7 +25,7 @@ describe('getVTokenContract', () => {
 
     getVTokenContract({ leToken: vBusd, signerOrProvider });
 
-    expect(getVBep20Contract).toHaveBeenCalledWith({
+    expect(getLeToken20Contract).toHaveBeenCalledWith({
       address: vBusd.address,
       signerOrProvider,
     });

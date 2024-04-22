@@ -27,7 +27,7 @@ export const Transactions: React.FC<TransactionsProps> = ({
   const { t } = useTranslation();
   const { chainId } = useChainId();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const columns: TableColumn<VoteDetail>[] = useMemo(

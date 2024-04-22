@@ -58,7 +58,6 @@ const useGetIsolatedPools = (input: TrimmedInput, options?: Options) => {
   const isPrimeEnabled = useIsFeatureEnabled({
     name: 'prime',
   });
-
   const poolLensContract = useGetPoolLensContract();
   const primeContract = useGetPrimeContract();
   const resilientOracleContract = useGetResilientOracleContract();

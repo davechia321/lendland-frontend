@@ -81,7 +81,7 @@ describe('BorrowForm', () => {
     // Check warning is displayed
     await waitFor(() => getByTestId(TEST_IDS.notice));
     expect(getByTestId(TEST_IDS.notice).textContent).toMatchInlineSnapshot(
-      '"The borrow cap of 100.00 XVS has been reached for this pool. You can not borrow from this market anymore until loans are repaid or its borrow cap is increased."',
+      '"The borrow cap of 100.00 LELA has been reached for this pool. You can not borrow from this market anymore until loans are repaid or its borrow cap is increased."',
     );
 
     // Check submit button is disabled
@@ -115,7 +115,7 @@ describe('BorrowForm', () => {
     // Check warning is displayed
     await waitFor(() => getByTestId(TEST_IDS.notice));
     expect(getByTestId(TEST_IDS.notice).textContent).toMatchInlineSnapshot(
-      '"You need to supply tokens and enable them as collateral before you can borrow XVS from this pool"',
+      '"You need to supply tokens and enable them as collateral before you can borrow LELA from this pool"',
     );
 
     // Check submit button is disabled
@@ -204,7 +204,7 @@ describe('BorrowForm', () => {
 
     await waitFor(() => getByTestId(TEST_IDS.notice));
     expect(getByTestId(TEST_IDS.notice).textContent).toMatchInlineSnapshot(
-      '"You can not borrow more than 90.00 XVS from this pool, as the borrow cap for this market is set at 100.00 XVS and 10.00 XVS are currently being borrowed from it."',
+      '"You can not borrow more than 90.00 LELA from this pool, as the borrow cap for this market is set at 100.00 LELA and 10.00 LELA are currently being borrowed from it."',
     );
 
     await waitFor(() =>

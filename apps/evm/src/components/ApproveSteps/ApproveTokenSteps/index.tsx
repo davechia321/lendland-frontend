@@ -36,8 +36,8 @@ export const ApproveTokenSteps: React.FC<ApproveTokenStepsProps> = ({
       showApprovalSteps={showApproveTokenStep}
       isApprovalActionLoading={isApproveTokenLoading}
       // NOTE: disable functionality for now
-      // approvalAction={approveToken}
-      approvalAction={async () => {}}
+      approvalAction={approveToken}
+      // approvalAction={async () => {}}
       firstStepLabel={t('approveTokenSteps.step1')}
       firstStepTooltip={isUsingSwap ? t('approveTokenSteps.approveTokenButton.tooltip') : undefined}
       firstStepButtonLabel={t('approveTokenSteps.approveTokenButton.text', {

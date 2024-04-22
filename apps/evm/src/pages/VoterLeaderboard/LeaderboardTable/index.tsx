@@ -27,7 +27,7 @@ export const LeaderboardTable: React.FC<LeaderboardTableProps> = ({
   const { t } = useTranslation();
   const styles = useStyles();
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const columns: TableColumn<VoterAccount>[] = useMemo(

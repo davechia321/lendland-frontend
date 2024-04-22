@@ -191,7 +191,7 @@ describe('Bridge', () => {
     );
   });
 
-  it('lets the user bridge XVS', async () => {
+  it('lets the user bridge LELA', async () => {
     const fakeBridgeXvsParams = {
       accountAddress: fakeAccountAddress,
       amountMantissa: fakeBalanceMantissa,
@@ -253,7 +253,7 @@ describe('Bridge', () => {
     // Check the warning shown to the user
     await waitFor(() =>
       expect(getByTestId(TEST_IDS.notice).textContent).toMatchInlineSnapshot(
-        '"You cannot bridge more than 0 XVS ($0) on the destination chain in a single transaction"',
+        '"You cannot bridge more than 0 LELA ($0) on the destination chain in a single transaction"',
       ),
     );
 
@@ -296,7 +296,7 @@ describe('Bridge', () => {
     // Check the warning shown to the user
     await waitFor(() =>
       expect(getByTestId(TEST_IDS.notice).textContent).toMatchInlineSnapshot(
-        '"You cannot bridge more than 0 XVS ($0) on the destination chain due to the 24-hour limit. This limit will be reset on 13 Jan 2024 12:00 PM"',
+        '"You cannot bridge more than 0 LELA ($0) on the destination chain due to the 24-hour limit. This limit will be reset on 13 Jan 2024 12:00 PM"',
       ),
     );
 
@@ -339,7 +339,7 @@ describe('Bridge', () => {
     // Check the warning shown to the user
     await waitFor(() =>
       expect(getByTestId(TEST_IDS.notice).textContent).toMatchInlineSnapshot(
-        '"You cannot bridge more than 1.00 XVS due to the bridge mint cap"',
+        '"You cannot bridge more than 1.00 LELA due to the bridge mint cap"',
       ),
     );
 

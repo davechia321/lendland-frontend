@@ -126,7 +126,7 @@ const useBridgeForm = ({ toChainIdRef, walletBalanceTokens, lela }: UseBridgeFor
       const maxSingleTransactionLimitTokens = maxSingleTransactionLimitUsd.dividedBy(xvsPriceUsd);
       const doesNotHaveEnoughXvs = walletBalanceTokens.lt(xvsAmountTokens);
 
-      // checks the if the XVS mint cap in the destination was or is going to be reached if the user tries
+      // checks the if the LELA mint cap in the destination was or is going to be reached if the user tries
       // to bridge the informed amount of tokens
       const isMintCapReached = getXvsBridgeMintStatusData
         ? getXvsBridgeMintStatusData.minterToCapMantissa.lte(
@@ -136,7 +136,7 @@ const useBridgeForm = ({ toChainIdRef, walletBalanceTokens, lela }: UseBridgeFor
 
       if (getXvsBridgeMintStatusData && isMintCapReached) {
         const { bridgeAmountMintedMantissa, minterToCapMantissa } = getXvsBridgeMintStatusData;
-        // calculate how much XVS is still available to be minted
+        // calculate how much LELA is still available to be minted
         const mintableXvsAmountMantissa = minterToCapMantissa.gt(bridgeAmountMintedMantissa)
           ? minterToCapMantissa.minus(bridgeAmountMintedMantissa)
           : BigNumber(0);

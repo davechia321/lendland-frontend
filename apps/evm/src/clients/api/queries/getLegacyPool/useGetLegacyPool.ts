@@ -57,7 +57,7 @@ const useGetLegacyPool = (input?: TrimmedInput, options?: Options) => {
 
   const { t } = useTranslation();
 
-  const lela = useGetToken({ symbol: 'XVS' });
+  const lela = useGetToken({ symbol: 'LELA' });
   const vai = useGetToken({ symbol: 'VAI' });
   const tokens = useGetTokens();
   const isPrimeEnabled = useIsFeatureEnabled({

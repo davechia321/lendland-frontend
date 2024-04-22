@@ -1,7 +1,7 @@
-import type { VBep20, VBnb } from 'libs/contracts';
+import type { LeToken20, VBnb } from 'libs/contracts';
 
 export interface GetVTokenInterestRateModelInput {
-  vTokenContract: VBep20 | VBnb;
+  vTokenContract: LeToken20 | VBnb;
 }
 
 export type GetVTokenInterestRateModelOutput = {

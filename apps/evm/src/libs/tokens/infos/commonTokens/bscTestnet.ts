@@ -66,7 +66,7 @@ export const tokens: Token[] = [
   {
     address: '0xB9e0E753630434d7863528cc73CB7AC638a7c8ff',
     decimals: 18,
-    symbol: 'XVS',
+    symbol: 'LELA',
     asset: lelaLogo,
   },
   {

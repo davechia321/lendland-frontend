@@ -9,7 +9,7 @@ import getXvsBridgeStatus from '.';
 vi.mock('libs/contracts');
 
 describe('getXvsBridgeStatus', () => {
-  it('returns the the data describing the status of the XVS bridge contract', async () => {
+  it('returns the the data describing the status of the LELA bridge contract', async () => {
     const mockDailyLimitResetTimestamp = '1705273290';
     const mockDailyLimitUsdMantissa = '500000000000000000000';
     const mockLast24HourTransferredUsdMantissa = '9310366874000000000';

@@ -269,7 +269,7 @@
     "inputs": [
       {
         "indexed": false,
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       },
@@ -351,7 +351,7 @@
     "inputs": [
       {
         "indexed": true,
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       },
@@ -370,7 +370,7 @@
     "inputs": [
       {
         "indexed": true,
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       },
@@ -389,7 +389,7 @@
     "inputs": [
       {
         "indexed": false,
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       }
@@ -440,7 +440,7 @@
     "inputs": [
       {
         "indexed": true,
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       },
@@ -478,7 +478,7 @@
     "inputs": [
       {
         "indexed": false,
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       },
@@ -522,7 +522,7 @@
     "inputs": [
       {
         "indexed": false,
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       },
@@ -623,7 +623,7 @@
     "inputs": [
       {
         "indexed": true,
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       },
@@ -711,7 +711,7 @@
     "name": "accountAssets",
     "outputs": [
       {
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "",
         "type": "address"
       }
@@ -767,7 +767,7 @@
     "name": "allMarkets",
     "outputs": [
       {
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "",
         "type": "address"
       }
@@ -849,7 +849,7 @@
         "type": "address"
       },
       {
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       }
@@ -950,7 +950,7 @@
     "name": "getAllMarkets",
     "outputs": [
       {
-        "internalType": "contract VToken[]",
+        "internalType": "contract LeToken[]",
         "name": "",
         "type": "address[]"
       }
@@ -969,7 +969,7 @@
     "name": "getAssetsIn",
     "outputs": [
       {
-        "internalType": "contract VToken[]",
+        "internalType": "contract LeToken[]",
         "name": "",
         "type": "address[]"
       }
@@ -1165,7 +1165,7 @@
   {
     "inputs": [
       {
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       }
@@ -1191,12 +1191,12 @@
       {
         "components": [
           {
-            "internalType": "contract VToken",
+            "internalType": "contract LeToken",
             "name": "vTokenCollateral",
             "type": "address"
           },
           {
-            "internalType": "contract VToken",
+            "internalType": "contract LeToken",
             "name": "vTokenBorrowed",
             "type": "address"
           },
@@ -1742,7 +1742,7 @@
   {
     "inputs": [
       {
-        "internalType": "contract VToken[]",
+        "internalType": "contract LeToken[]",
         "name": "marketsList",
         "type": "address[]"
       },
@@ -1778,7 +1778,7 @@
   {
     "inputs": [
       {
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       },
@@ -1832,7 +1832,7 @@
   {
     "inputs": [
       {
-        "internalType": "contract VToken[]",
+        "internalType": "contract LeToken[]",
         "name": "leTokens",
         "type": "address[]"
       },
@@ -1850,7 +1850,7 @@
   {
     "inputs": [
       {
-        "internalType": "contract VToken[]",
+        "internalType": "contract LeToken[]",
         "name": "leTokens",
         "type": "address[]"
       },
@@ -1939,7 +1939,7 @@
   {
     "inputs": [
       {
-        "internalType": "contract VToken",
+        "internalType": "contract LeToken",
         "name": "leToken",
         "type": "address"
       }

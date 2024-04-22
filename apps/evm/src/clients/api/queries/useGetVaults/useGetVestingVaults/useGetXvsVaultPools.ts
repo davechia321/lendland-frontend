@@ -34,7 +34,7 @@ const useGetXvsVaultPools = ({
   const xvsVaultContract = useGetXvsVaultContract();
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const poolQueries: UseQueryOptions<

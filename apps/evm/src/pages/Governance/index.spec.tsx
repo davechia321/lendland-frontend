@@ -139,7 +139,7 @@ describe('Governance', () => {
     getByText(en.connectWallet.connectButton);
   });
 
-  it('prompts user to deposit XVS', async () => {
+  it('prompts user to deposit LELA', async () => {
     const vaultsCopy = _cloneDeep(vaults);
     vaultsCopy[1].userStakedMantissa = new BigNumber(0);
     (getCurrentVotes as Vi.Mock).mockImplementationOnce(() => ({

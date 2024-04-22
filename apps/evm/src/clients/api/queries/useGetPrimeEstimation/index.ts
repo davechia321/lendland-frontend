@@ -11,7 +11,7 @@ import { NULL_ADDRESS } from 'constants/address';
 import { DAYS_PER_YEAR } from 'constants/daysPerYear';
 import type FunctionKey from 'constants/functionKey';
 import { useGetToken } from 'libs/tokens';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 import { convertMantissaToTokens } from 'utilities';
 
 interface UseGetPrimeEstimationInput {
@@ -19,7 +19,7 @@ interface UseGetPrimeEstimationInput {
   suppliedAmountMantissa: BigNumber;
   borrowedAmountMantissa: BigNumber;
   stakedAmountXvsMantissa: BigNumber;
-  leToken: VToken | undefined;
+  leToken: LeToken | undefined;
 }
 
 interface UseGetPrimeEstimationOutput {
@@ -59,7 +59,7 @@ const useGetPrimeEstimation = (
   options?: Options,
 ) => {
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const enabled = !!options?.enabled && !!leToken;

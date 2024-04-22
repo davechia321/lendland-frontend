@@ -142,7 +142,7 @@ const Proposal = () => {
   );
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
   const tokens = useGetTokens();
 

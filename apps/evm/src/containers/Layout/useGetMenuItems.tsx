@@ -51,13 +51,13 @@ const useGetMenuItems = () => {
       });
     }
 
-    menuItems.push({
-      to: routes.corePool.path,
-      // Translation key: do not remove this comment
-      // t('layout.menuItems.corePool')
-      i18nKey: "layout.menuItems.corePool",
-      iconName: "venus",
-    });
+    // menuItems.push({
+    //   to: routes.corePool.path,
+    //   // Translation key: do not remove this comment
+    //   // t('layout.menuItems.corePool')
+    //   i18nKey: "layout.menuItems.corePool",
+    //   iconName: "venus",
+    // });
 
     if (isolatedPoolsRouteEnabled) {
       menuItems.push({

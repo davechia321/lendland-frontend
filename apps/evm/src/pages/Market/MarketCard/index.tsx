@@ -62,8 +62,8 @@ export const MarketCard: React.FC<MarketCardProps> = ({
           >
             <p className="text-grey mb-1 text-sm">{stat.label}</p>
 
-            {/* <p className="text-sm font-semibold sm:text-lg">{stat.value}</p> */}
-            <p className="text-sm font-semibold sm:text-lg">0.0%</p>
+            <p className="text-sm font-semibold sm:text-lg">{stat.value}</p>
+            {/* <p className="text-sm font-semibold sm:text-lg">0.0%</p> */}
           </div>
         ))}
       </div>

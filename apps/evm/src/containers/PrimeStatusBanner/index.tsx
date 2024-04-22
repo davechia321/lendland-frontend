@@ -134,8 +134,8 @@ export const PrimeStatusBannerUi: React.FC<PrimeStatusBannerUiProps> = ({
             GreenText: <span className="text-green" />,
           }}
           values={{
-            // percentage: readableApyBoostPercentage,
-            percentage: '0%',
+            percentage: readableApyBoostPercentage,
+            // percentage: '0%',
           }}
         />
       );
@@ -232,7 +232,7 @@ export const PrimeStatusBannerUi: React.FC<PrimeStatusBannerUiProps> = ({
                     }}
                     values={{
                       // stakeDelta: readableStakeDeltaTokens,
-                      // TODO: need to update XVS to LELA from readableStakeDeltaTokens
+                      // TODO: need to update LELA to LELA from readableStakeDeltaTokens
                       stakeDelta: '0 LELA',
                       claimWaitingPeriod: readableClaimWaitingPeriod,
                     }}
@@ -246,7 +246,7 @@ export const PrimeStatusBannerUi: React.FC<PrimeStatusBannerUiProps> = ({
                     }}
                     values={{
                       // stakeDelta: readableStakeDeltaTokens,
-                      // TODO: need to update XVS to LELA from readableStakeDeltaTokens
+                      // TODO: need to update LELA to LELA from readableStakeDeltaTokens
                       stakeDelta: '0 LELA',
                       claimWaitingPeriod: readableClaimWaitingPeriod,
                     }}
@@ -309,8 +309,8 @@ export const PrimeStatusBannerUi: React.FC<PrimeStatusBannerUiProps> = ({
             <PrimaryButton
               data-testid={TEST_IDS.stakeXvsButton}
               // NOTE: disable functionality for now
-              // onClick={onRedirectToXvsVaultPage}
-              onClick={() => {}}
+              onClick={onRedirectToXvsVaultPage}
+              // onClick={() => {}}
               className="w-full whitespace-nowrap sm:w-auto"
             >
               {t('primeStatusBanner.stakeButtonLabel')}
@@ -349,7 +349,7 @@ const PrimeStatusBanner: React.FC<PrimeStatusBannerProps> = props => {
   const isAccountPrime = !!getPrimeTokenData?.exists;
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { data: primeStatusData, isLoading: isLoadingPrimeStatus } = useGetPrimeStatus(

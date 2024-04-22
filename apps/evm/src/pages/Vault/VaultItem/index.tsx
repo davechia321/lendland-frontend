@@ -81,22 +81,22 @@ export const VaultItemUi: React.FC<VaultItemUiProps> = ({
     () => [
       {
         title: t('vaultItem.stakingApr', { stakeTokenName: stakedToken.symbol }),
-        // value: formatPercentageToReadableValue(stakingAprPercentage),
-        value: '0%',
+        value: formatPercentageToReadableValue(stakingAprPercentage),
+        // value: '0%',
       },
       {
         title: t('vaultItem.dailyEmission'),
         value: (
           <>
             <TokenIcon css={styles.tokenIcon} token={rewardToken} />
-            {/* {convertMantissaToTokens({
+            {convertMantissaToTokens({
               value: dailyEmissionMantissa,
               token: rewardToken,
               returnInReadableFormat: true,
 
               addSymbol: false,
-            })} */}
-            0
+            })}
+            {/* 0 */}
           </>
         ),
       },
@@ -105,14 +105,14 @@ export const VaultItemUi: React.FC<VaultItemUiProps> = ({
         value: (
           <>
             <TokenIcon css={styles.tokenIcon} token={stakedToken} />
-            {/* {convertMantissaToTokens({
+            {convertMantissaToTokens({
               value: totalStakedMantissa,
               token: stakedToken,
               returnInReadableFormat: true,
 
               addSymbol: false,
-            })} */}
-            0
+            })}
+            {/* 0 */}
           </>
         ),
       },
@@ -190,9 +190,9 @@ export const VaultItemUi: React.FC<VaultItemUiProps> = ({
 
         <div css={styles.buttonsWrapper}>
           <Button
-            onClick={() => {}}
+            // onClick={() => {}}
             // NOTE: disable functionality for now
-            // onClick={onStake}
+            onClick={onStake}
             css={styles.button}
             variant="primary"
             disabled={isPaused || hasPendingWithdrawalsFromBeforeUpgrade}
@@ -202,9 +202,9 @@ export const VaultItemUi: React.FC<VaultItemUiProps> = ({
 
           {canWithdraw && (
             <Button
-              onClick={() => {}}
+              // onClick={() => {}}
               // NOTE: disable functionality for now
-              // onClick={onWithdraw}
+              onClick={onWithdraw}
               css={styles.button}
               variant="secondary"
               disabled={isPaused}

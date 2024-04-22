@@ -1,9 +1,9 @@
 import BigNumber from 'bignumber.js';
 
-import type { VBep20, VBnb } from 'libs/contracts';
+import type { LeToken20, VBnb } from 'libs/contracts';
 
 export interface GetVTokenBalanceOfInput {
-  vTokenContract: VBep20 | VBnb;
+  vTokenContract: LeToken20 | VBnb;
   accountAddress: string;
 }
 

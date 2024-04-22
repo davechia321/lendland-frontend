@@ -35,10 +35,10 @@ const formatToVestingVaultPendingRewardGroup = ({
     return;
   }
 
-  const rewardToken = tokens.find(token => token.symbol === 'XVS');
+  const rewardToken = tokens.find(token => token.symbol === 'LELA');
 
   if (!rewardToken) {
-    logError('Record missing for reward token: XVS');
+    logError('Record missing for reward token: LELA');
     return;
   }
 

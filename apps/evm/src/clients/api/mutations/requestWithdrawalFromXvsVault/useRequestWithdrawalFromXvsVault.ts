@@ -24,7 +24,7 @@ const useRequestWithdrawalFromXvsVault = (options?: Options) => {
   });
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { captureAnalyticEvent } = useAnalytics();
@@ -42,7 +42,7 @@ const useRequestWithdrawalFromXvsVault = (options?: Options) => {
       const { poolIndex, amountMantissa } = input;
 
       if (lela) {
-        captureAnalyticEvent('Token withdrawal requested from XVS vault', {
+        captureAnalyticEvent('Token withdrawal requested from LELA vault', {
           poolIndex,
           rewardTokenSymbol: lela.symbol,
           tokenAmountTokens: convertMantissaToTokens({

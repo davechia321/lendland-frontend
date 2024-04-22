@@ -1002,7 +1002,7 @@ const _abi = [
         type: "address",
       },
       {
-        internalType: "contract VToken",
+        internalType: "contract LeToken",
         name: "vTokenCollateral",
         type: "address",
       },

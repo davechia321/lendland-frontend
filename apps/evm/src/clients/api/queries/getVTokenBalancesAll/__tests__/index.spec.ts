@@ -21,13 +21,13 @@ describe('api/queries/getVTokenBalancesAll', () => {
 
     const fakeContract = {
       callStatic: {
-        vTokenBalancesAll: vTokenBalancesAllCallMock,
+        leTokenBalancesAll: vTokenBalancesAllCallMock,
       },
     } as unknown as PoolLens;
 
     const response = await getVTokenBalancesAll({
       poolLensContract: fakeContract,
-      vTokenAddresses: [''],
+      leTokenAddresses: [''],
       account: fakeAddress,
     });
 

@@ -28,7 +28,7 @@ const useExecuteWithdrawalFromXvsVault = (
   });
 
   const lela = useGetToken({
-    symbol: 'XVS',
+    symbol: 'LELA',
   });
 
   const { captureAnalyticEvent } = useAnalytics();
@@ -47,7 +47,7 @@ const useExecuteWithdrawalFromXvsVault = (
       const accountAddress = await xvsVaultContract?.signer.getAddress();
 
       if (lela) {
-        captureAnalyticEvent('Token withdrawals executed from XVS vault', {
+        captureAnalyticEvent('Token withdrawals executed from LELA vault', {
           poolIndex,
           rewardTokenSymbol: lela.symbol,
         });

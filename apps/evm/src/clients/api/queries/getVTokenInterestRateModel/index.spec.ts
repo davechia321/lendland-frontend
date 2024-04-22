@@ -1,4 +1,4 @@
-import type { VBep20 } from 'libs/contracts';
+import type { LeToken20 } from 'libs/contracts';
 
 import getInterestRateModel from '.';
 
@@ -9,7 +9,7 @@ describe('api/queries/getVTokenInterestRateModel', () => {
 
     const fakeContract = {
       interestRateModel: interestRateModelMock,
-    } as unknown as VBep20;
+    } as unknown as LeToken20;
 
     const response = await getInterestRateModel({
       vTokenContract: fakeContract,

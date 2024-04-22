@@ -116,8 +116,8 @@ const SubmitSection: React.FC<SubmitSectionProps> = ({
           !isFromTokenApproved
         }
         // NOTE: disable functionality for now
-        // onClick={onSubmit}
-        onClick={() => {}}
+        onClick={onSubmit}
+        // onClick={() => {}}
         loading={isSubmitting}
       >
         {submitButtonLabel}

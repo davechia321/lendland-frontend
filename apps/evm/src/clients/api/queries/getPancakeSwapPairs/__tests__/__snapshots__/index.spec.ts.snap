@@ -105,7 +105,7 @@ exports[`api/queries/getPancakeSwapPairs > returns pairs in the right format on 
             "isToken": true,
             "name": undefined,
             "projectLink": undefined,
-            "symbol": "XVS",
+            "symbol": "LELA",
           },
           "decimalScale": JSBI [
             660865024,
@@ -223,7 +223,7 @@ exports[`api/queries/getPancakeSwapPairs > returns pairs in the right format on 
             "isToken": true,
             "name": undefined,
             "projectLink": undefined,
-            "symbol": "XVS",
+            "symbol": "LELA",
           },
           "decimalScale": JSBI [
             660865024,
@@ -341,7 +341,7 @@ exports[`api/queries/getPancakeSwapPairs > returns pairs in the right format on 
             "isToken": true,
             "name": undefined,
             "projectLink": undefined,
-            "symbol": "XVS",
+            "symbol": "LELA",
           },
           "decimalScale": JSBI [
             660865024,
@@ -407,7 +407,7 @@ exports[`api/queries/getPancakeSwapPairs > skips token combinations for which a 
             "isToken": true,
             "name": undefined,
             "projectLink": undefined,
-            "symbol": "XVS",
+            "symbol": "LELA",
           },
           "decimalScale": JSBI [
             660865024,
@@ -584,7 +584,7 @@ exports[`api/queries/getPancakeSwapPairs > skips token combinations for which a 
             "isToken": true,
             "name": undefined,
             "projectLink": undefined,
-            "symbol": "XVS",
+            "symbol": "LELA",
           },
           "decimalScale": JSBI [
             660865024,
@@ -702,7 +702,7 @@ exports[`api/queries/getPancakeSwapPairs > skips token combinations for which a 
             "isToken": true,
             "name": undefined,
             "projectLink": undefined,
-            "symbol": "XVS",
+            "symbol": "LELA",
           },
           "decimalScale": JSBI [
             660865024,

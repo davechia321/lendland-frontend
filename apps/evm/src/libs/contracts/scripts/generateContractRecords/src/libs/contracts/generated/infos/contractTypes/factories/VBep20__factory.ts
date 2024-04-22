@@ -4,7 +4,7 @@
 
 import { Contract, Signer, utils } from "ethers";
 import type { Provider } from "@ethersproject/providers";
-import type { VBep20, VBep20Interface } from "../VBep20";
+import type { LeToken20, VBep20Interface } from "../LeToken20";
 
 const _abi = [
   {
@@ -1936,7 +1936,7 @@ export class VBep20__factory {
   static createInterface(): VBep20Interface {
     return new utils.Interface(_abi) as VBep20Interface;
   }
-  static connect(address: string, signerOrProvider: Signer | Provider): VBep20 {
-    return new Contract(address, _abi, signerOrProvider) as VBep20;
+  static connect(address: string, signerOrProvider: Signer | Provider): LeToken20 {
+    return new Contract(address, _abi, signerOrProvider) as LeToken20;
   }
 }

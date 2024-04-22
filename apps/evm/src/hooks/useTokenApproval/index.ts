@@ -85,6 +85,7 @@ const useTokenApproval = ({
   );
 
   const approveToken = async () => {
+    console.log("approveToken has been called");
     if (!spenderAddress) {
       throw new VError({ type: 'unexpected', code: 'somethingWentWrong' });
     }

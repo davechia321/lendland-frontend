@@ -11,7 +11,7 @@ exports[`getPendingRewards > returns pool rewards of the user in the correct for
         "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
         "asset": "/src/libs/tokens/img/lela.svg",
         "decimals": 18,
-        "symbol": "XVS",
+        "symbol": "LELA",
       },
       "type": "legacyPool",
       "vTokenAddressesWithPendingReward": [
@@ -48,7 +48,7 @@ exports[`getPendingRewards > returns pool rewards of the user in the correct for
         "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
         "asset": "/src/libs/tokens/img/lela.svg",
         "decimals": 18,
-        "symbol": "XVS",
+        "symbol": "LELA",
       },
       "stakedToken": {
         "address": "0x5fFbE5302BadED40941A403228E6AD03f93752d9",
@@ -67,7 +67,7 @@ exports[`getPendingRewards > returns pool rewards of the user in the correct for
         "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
         "asset": "/src/libs/tokens/img/lela.svg",
         "decimals": 18,
-        "symbol": "XVS",
+        "symbol": "LELA",
       },
       "stakedToken": {
         "address": "0x5fFbE5302BadED40941A403228E6AD03f93752d9",
@@ -92,7 +92,7 @@ exports[`getPendingRewards > returns pool rewards of the user, including Prime r
         "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
         "asset": "/src/libs/tokens/img/lela.svg",
         "decimals": 18,
-        "symbol": "XVS",
+        "symbol": "LELA",
       },
       "type": "legacyPool",
       "vTokenAddressesWithPendingReward": [
@@ -129,7 +129,7 @@ exports[`getPendingRewards > returns pool rewards of the user, including Prime r
         "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
         "asset": "/src/libs/tokens/img/lela.svg",
         "decimals": 18,
-        "symbol": "XVS",
+        "symbol": "LELA",
       },
       "stakedToken": {
         "address": "0x5fFbE5302BadED40941A403228E6AD03f93752d9",
@@ -148,7 +148,7 @@ exports[`getPendingRewards > returns pool rewards of the user, including Prime r
         "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
         "asset": "/src/libs/tokens/img/lela.svg",
         "decimals": 18,
-        "symbol": "XVS",
+        "symbol": "LELA",
       },
       "stakedToken": {
         "address": "0x5fFbE5302BadED40941A403228E6AD03f93752d9",
@@ -178,7 +178,7 @@ exports[`getPendingRewards > returns pool rewards of the user, including Prime r
             "address": "0xB9e0E753630434d7863528cc73CB7AC638a7c8ff",
             "asset": "/src/libs/tokens/img/lela.svg",
             "decimals": 18,
-            "symbol": "XVS",
+            "symbol": "LELA",
           },
         },
       ],

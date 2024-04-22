@@ -22,7 +22,7 @@ const baseProps: TransactionFormProps = {
   onSubmit: noop,
   isSubmitting: false,
   availableTokensMantissa: new BigNumber('100000000000000000000000'),
-  availableTokensLabel: 'Available XVS',
+  availableTokensLabel: 'Available LELA',
   lockingPeriodMs: 1000 * 60 * 60 * 24 * 3, // 3 days
 };
 

@@ -59,7 +59,7 @@ const ConvertVrt = () => {
   const { data: vrtConversionEndTimeData } = useGetVrtConversionEndTime();
   const { data: vrtConversionRatioData } = useGetVrtConversionRatio();
   const lela = useGetToken({
-    symbol: "XVS",
+    symbol: "LELA",
   });
 
   const { data: { totalWithdrawableAmount: xvsWithdrawableAmount } = {} } =

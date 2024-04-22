@@ -6,7 +6,7 @@ import FunctionKey from 'constants/functionKey';
 import { type UseSendTransactionOptions, useSendTransaction } from 'hooks/useSendTransaction';
 import { useGetNativeTokenGatewayContract } from 'libs/contracts';
 import { useChainId } from 'libs/wallet';
-import type { VToken } from 'types';
+import type { LeToken } from 'types';
 import { callOrThrow } from 'utilities';
 
 type TrimmedWrapTokensAndRepayInput = Omit<WrapTokensAndRepayInput, 'nativeTokenGatewayContract'>;
@@ -17,7 +17,7 @@ const useWrapTokensAndRepay = (
     leToken,
     poolComptrollerAddress,
     accountAddress,
-  }: { leToken: VToken; poolComptrollerAddress: string; accountAddress: string },
+  }: { leToken: LeToken; poolComptrollerAddress: string; accountAddress: string },
   options?: Options,
 ) => {
   const { chainId } = useChainId();
