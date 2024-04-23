@@ -126,10 +126,6 @@ const XvsTable: React.FC = () => {
     symbol: 'LELA',
   });
 
-  const lela = useGetToken({
-    symbol: 'LELA'
-  })
-
   // const { data: getLegacyPoolData, isLoading: isGetLegacyPoolLoading } = useGetLegacyPool({
   //   accountAddress,
   // });

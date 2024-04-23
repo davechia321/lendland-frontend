@@ -32,13 +32,13 @@ const useGetMenuItems = () => {
       },
     ];
 
-    menuItems.push({
-      to: routes.vaults.path,
-      // Translation key: do not remove this comment
-      // t('layout.menuItems.vaults')
-      i18nKey: "layout.menuItems.vaults",
-      iconName: "vault",
-    });
+    // menuItems.push({
+    //   to: routes.vaults.path,
+    //   // Translation key: do not remove this comment
+    //   // t('layout.menuItems.vaults')
+    //   i18nKey: "layout.menuItems.vaults",
+    //   iconName: "vault",
+    // });
 
     // Insert account page if wallet is connected
     if (accountAddress) {
@@ -89,24 +89,24 @@ const useGetMenuItems = () => {
     //   });
     // }
 
-    menuItems.push({
-      to: routes.governance.path,
-      // Translation key: do not remove this comment
-      // t('layout.menuItems.governance')
-      i18nKey: "layout.menuItems.governance",
-      iconName: "market",
-    });
+    // menuItems.push({
+    //   to: routes.governance.path,
+    //   // Translation key: do not remove this comment
+    //   // t('layout.menuItems.governance')
+    //   i18nKey: "layout.menuItems.governance",
+    //   iconName: "market",
+    // });
 
-    if (bridgeRouteEnabled) {
-      menuItems.push({
-        to: routes.bridge.path,
-        // isNew: true,
-        // Translation key: do not remove this comment
-        // t('layout.menuItems.bridge')
-        i18nKey: "layout.menuItems.bridge",
-        iconName: "bridge",
-      });
-    }
+    // if (bridgeRouteEnabled) {
+    //   menuItems.push({
+    //     to: routes.bridge.path,
+    //     // isNew: true,
+    //     // Translation key: do not remove this comment
+    //     // t('layout.menuItems.bridge')
+    //     i18nKey: "layout.menuItems.bridge",
+    //     iconName: "bridge",
+    //   });
+    // }
 
     // if (xvsRouteEnabled) {
     //   menuItems.push({
@@ -118,15 +118,15 @@ const useGetMenuItems = () => {
     //   });
     // }
 
-    if (lelaRouteEnabled) {
-      menuItems.push({
-        to: routes.lela.path,
-        // Translation key: do not remove this comment
-        // t('layout.menuItems.lela')
-        i18nKey: "layout.menuItems.lela",
-        iconName: "circledLendLand",
-      });
-    }
+    // if (lelaRouteEnabled) {
+    //   menuItems.push({
+    //     to: routes.lela.path,
+    //     // Translation key: do not remove this comment
+    //     // t('layout.menuItems.lela')
+    //     i18nKey: "layout.menuItems.lela",
+    //     iconName: "circledLendLand",
+    //   });
+    // }
 
     // if (vaiRouteEnabled) {
     //   menuItems.push({
